@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | RCForge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css"><link rel="stylesheet" href="/assets/css/animations.css"><link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav class="navbar" id="navbar"><div class="navbar-inner"><a href="/index.html" class="navbar-logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 8h6l2 4h12l4 12H4V8z" stroke="#e10600" stroke-width="2" fill="none"/><circle cx="10" cy="24" r="3" fill="#e10600"/><circle cx="22" cy="24" r="3" fill="#e10600"/></svg>RC<span class="logo-accent">Forge</span></a><ul class="navbar-menu"><li><a href="/index.html">Home</a></li><li class="has-dropdown"><a href="/shop.html">Shop</a><div class="dropdown-menu"><div class="dropdown-label">Categories</div><a href="/shop.html?category=maintenance">Maintenance</a><a href="/shop.html?category=storage">Storage</a><a href="/shop.html?category=racing">Racing</a><a href="/shop.html?category=car-accessories">RC Car Accessories</a><a href="/shop.html?category=plane-accessories">RC Plane Accessories</a><a href="/shop.html?category=boat-accessories">RC Boat Accessories</a></div></li><li><a href="/bundles.html">Bundles</a></li><li><a href="/learn.html">Learn</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul><div class="navbar-actions"><div class="navbar-search">
+          <button class="navbar-search-btn" onclick="toggleSearch()" title="Search">
+            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </button>
+          <input type="text" class="navbar-search-input" aria-label="Search products" placeholder="Search products..." oninput="handleSearchInput(this.value)" onkeydown="if(event.key==='Enter'){window.location.href='/shop.html?search='+this.value;}" />
+          <div class="search-results"></div>
+        </div>
+        <a href="/login.html" class="navbar-icon-btn" data-auth-link aria-label="Account"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg></a><a href="#" class="navbar-icon-btn" data-cart-toggle onclick="toggleCartDrawer(); return false;" aria-label="Open cart"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg><span class="cart-count" style="display:none">0</span></a><button type="button" class="navbar-toggle" onclick="toggleMobileMenu()" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button></div></div></nav>
+  <div class="mobile-menu"><a href="/index.html">Home</a><a href="/shop.html">Shop All</a><a href="/shop.html?category=maintenance">Maintenance</a><a href="/shop.html?category=storage">Storage</a><a href="/shop.html?category=racing">Racing</a><a href="/bundles.html">Bundles</a><a href="/learn.html">Learn</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/wishlist.html">Wishlist</a><a href="/login.html">Login / Register</a></div>
+  <div class="cart-overlay"></div><div class="cart-drawer"><div class="cart-drawer-header"><h3>Your Cart</h3><button type="button" class="cart-drawer-close" onclick="toggleCartDrawer()" aria-label="Close cart">&times;</button></div><div class="cart-drawer-body"></div><div class="cart-drawer-footer"></div></div>
+
+  <main>
+  <div class="breadcrumb"><div class="container"><a href="/index.html">Home</a><span class="sep">/</span><a href="/policies/faq.html">Policies</a><span class="sep">/</span><span class="current">Privacy Policy</span></div></div>
+
+  <div class="container">
+    <div class="policy-page">
+      <span class="label-text">RCForge Policies</span>
+      <h1>Privacy Policy</h1>
+      <p class="last-updated">Last updated: August 6, 2026</p>
+      <div class="policy-content">
+        <p>ORENVA MERCANTILE LLC ("we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website orenvamercantile.com. We operate in compliance with the Colorado Privacy Act (CPA), the California Consumer Privacy Act (CCPA), the California Privacy Rights Act (CPRA), and the General Data Protection Regulation (GDPR).</p>
+
+        <h2>1. Information We Collect</h2>
+        <h3>Personal Information You Provide</h3>
+        <ul>
+          <li><strong>Contact Information:</strong> Name, email address, phone number, shipping address.</li>
+          <li><strong>Account Information:</strong> Email, password (encrypted), account preferences.</li>
+          <li><strong>Order Information:</strong> Purchase history, payment details (processed via secure third-party payment processors; we do not store full card numbers).</li>
+          <li><strong>Communication:</strong> Messages you send via our contact form or email.</li>
+        </ul>
+        <h3>Information Collected Automatically</h3>
+        <ul>
+          <li><strong>Device & Usage Data:</strong> IP address, browser type, operating system, pages visited, time spent, referring URLs.</li>
+          <li><strong>Cookies & Tracking Technologies:</strong> See our <a href="/policies/cookie.html">Cookie Policy</a> for details.</li>
+        </ul>
+        <h3>Information from Third Parties</h3>
+        <p>We may receive information from third-party services such as payment processors, shipping carriers, and analytics providers.</p>
+
+        <h2>2. How We Use Your Information</h2>
+        <ul>
+          <li>Process and fulfill orders, including shipping and returns.</li>
+          <li>Provide customer support and respond to inquiries.</li>
+          <li>Send order confirmations, shipping notifications, and important account alerts.</li>
+          <li>Send marketing emails (only if you opt in; you may unsubscribe at any time).</li>
+          <li>Improve our website, products, and services through analytics.</li>
+          <li>Detect, prevent, and address fraud, security issues, and technical problems.</li>
+          <li>Comply with legal obligations under Colorado and federal law.</li>
+        </ul>
+
+        <h2>3. Legal Basis for Processing (GDPR)</h2>
+        <p>For users in the European Economic Area, we process your personal data based on:</p>
+        <ul>
+          <li><strong>Consent:</strong> When you provide consent (e.g., marketing emails).</li>
+          <li><strong>Contract Performance:</strong> To fulfill orders and provide services.</li>
+          <li><strong>Legal Obligation:</strong> To comply with applicable laws.</li>
+          <li><strong>Legitimate Interest:</strong> For fraud prevention and service improvement.</li>
+        </ul>
+
+        <h2>4. Information Sharing & Disclosure</h2>
+        <p>We do not sell your personal information. We may share data with:</p>
+        <ul>
+          <li><strong>Service Providers:</strong> Payment processors (Stripe, PayPal), shipping carriers (USPS, UPS, FedEx), email service providers, and analytics platforms.</li>
+          <li><strong>Legal Authorities:</strong> When required by law, court order, or government regulation.</li>
+          <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or asset sale.</li>
+          <li><strong>With Your Consent:</strong> When you explicitly authorize sharing.</li>
+        </ul>
+
+        <h2>5. Your Privacy Rights</h2>
+        <h3>Under Colorado Privacy Act (CPA) & CCPA/CPRA</h3>
+        <p>You have the right to:</p>
+        <ul>
+          <li><strong>Access:</strong> Request a copy of the personal information we hold about you.</li>
+          <li><strong>Correct:</strong> Request correction of inaccurate or incomplete data.</li>
+          <li><strong>Delete:</strong> Request deletion of your personal information (with certain exceptions).</li>
+          <li><strong>Data Portability:</strong> Receive your data in a portable, machine-readable format.</li>
+          <li><strong>Opt-Out of Sale:</strong> We do not sell your data, but you may opt out of any future sale.</li>
+          <li><strong>Opt-Out of Targeted Advertising:</strong> Request that we not use your data for targeted ads.</li>
+          <li><strong>Limit Processing of Sensitive Data:</strong> Request restrictions on sensitive personal data.</li>
+          <li><strong>Appeal:</strong> Appeal our decision regarding any privacy rights request.</li>
+        </ul>
+        <h3>Exercising Your Rights</h3>
+        <p>To exercise any of these rights, contact us at <a href="mailto:support@orenvamercantile.com">support@orenvamercantile.com</a>. We will respond within the period required by applicable privacy law.</p>
+        <p><strong>Do Not Sell or Share:</strong> To opt out of the sale or sharing of your personal information, visit our <a href="/policies/do-not-sell.html">Do Not Sell My Info</a> page.</p>
+        <p><strong>Global Privacy Control (GPC):</strong> We automatically detect and honor GPC browser signals.</p>
+
+        <h3>Children's Privacy (COPPA)</h3>
+        <p>Our website is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe we have collected such information, please contact us immediately and we will delete it.</p>
+
+        <h2>6. Data Security</h2>
+        <p>We implement industry-standard security measures including SSL/TLS encryption, secure payment processing, access controls, and regular security audits. However, no method of transmission over the internet is 100% secure.</p>
+
+        <h2>7. Data Retention</h2>
+        <p>We retain personal information only as long as necessary to fulfill the purposes outlined in this policy, comply with legal obligations, resolve disputes, and enforce our agreements. Order records are retained for 7 years for tax and accounting purposes.</p>
+
+        <h2>8. International Users</h2>
+        <p>If you access our website from outside the United States, please be aware that your information will be transferred to and processed in the United States. By using our website, you consent to this transfer.</p>
+
+        <h2>9. Third-Party Links</h2>
+        <p>Our website may contain links to third-party websites. We are not responsible for the privacy practices of these external sites. We encourage you to review their privacy policies.</p>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. We will notify you of significant changes by posting the updated policy on this page and updating the "Last updated" date. We encourage you to review this page periodically.</p>
+
+        <h2>11. Contact Us</h2>
+        <p>If you have questions about this Privacy Policy or wish to exercise your privacy rights, contact:</p>
+        <p><strong>ORENVA MERCANTILE LLC</strong><br>353 N 4th Ave Suite 100<br>Pocatello, ID 83201<br>Bannock County<br>Email: <a href="mailto:support@orenvamercantile.com">support@orenvamercantile.com</a></p>
+      </div>
+    </div>
+  </div>
+
+  </main>
+<footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="/index.html" class="navbar-logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 8h6l2 4h12l4 12H4V8z" stroke="#e10600" stroke-width="2" fill="none"/><circle cx="10" cy="24" r="3" fill="#e10600"/><circle cx="22" cy="24" r="3" fill="#e10600"/></svg>RC<span class="logo-accent">Forge</span></a><p>Tools, Gear & Accessories For RC Enthusiasts. Operated from Pocatello, Idaho, serving RC enthusiasts worldwide.</p></div>
+        <div class="footer-col"><h5>Shop</h5><a href="/shop.html?category=maintenance">Maintenance</a><a href="/shop.html?category=storage">Storage</a><a href="/shop.html?category=racing">Racing</a><a href="/bundles.html">Bundles</a></div>
+        <div class="footer-col"><h5>Company</h5><a href="/about.html">About Us</a><a href="/contact.html">Contact</a><a href="/learn.html">Learn</a></div>
+        <div class="footer-col"><h5>Support</h5><a href="/policies/returns.html">Returns</a><a href="/policies/shipping.html">Shipping</a><a href="/policies/warranty.html">Warranty</a><a href="/policies/faq.html">FAQ</a></div>
+        <div class="footer-col"><h5>Legal</h5><a href="/policies/privacy.html">Privacy Policy</a><a href="/policies/terms.html">Terms of Service</a><a href="/policies/cookie.html">Cookie Policy</a><a href="/policies/do-not-sell.html">Do Not Sell My Info</a><a href="/policies/accessibility.html">Accessibility</a></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 ORENVA MERCANTILE LLC. Pocatello, Idaho. All rights reserved.</p><div class="payment-icons" data-payment-icons></div></div>
+    </div>
+  </footer>
+  <script src="/assets/js/site-config.js"></script>
+  <script src="/assets/js/commerce.js"></script>
+  <script src="/assets/js/api.js"></script><script src="/assets/js/app.js"></script><script src="/assets/js/cart.js"></script><script src="/assets/js/animations.js"></script>
+  <script src="/assets/js/seo.js"></script>
+</body>
+</html>

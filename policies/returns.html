@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Return Policy | RCForge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css"><link rel="stylesheet" href="/assets/css/animations.css"><link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav class="navbar" id="navbar"><div class="navbar-inner"><a href="/index.html" class="navbar-logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 8h6l2 4h12l4 12H4V8z" stroke="#e10600" stroke-width="2" fill="none"/><circle cx="10" cy="24" r="3" fill="#e10600"/><circle cx="22" cy="24" r="3" fill="#e10600"/></svg>RC<span class="logo-accent">Forge</span></a><ul class="navbar-menu"><li><a href="/index.html">Home</a></li><li class="has-dropdown"><a href="/shop.html">Shop</a><div class="dropdown-menu"><div class="dropdown-label">Categories</div><a href="/shop.html?category=maintenance">Maintenance</a><a href="/shop.html?category=storage">Storage</a><a href="/shop.html?category=racing">Racing</a><a href="/shop.html?category=car-accessories">RC Car Accessories</a><a href="/shop.html?category=plane-accessories">RC Plane Accessories</a><a href="/shop.html?category=boat-accessories">RC Boat Accessories</a></div></li><li><a href="/bundles.html">Bundles</a></li><li><a href="/learn.html">Learn</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul><div class="navbar-actions"><div class="navbar-search">
+          <button class="navbar-search-btn" onclick="toggleSearch()" title="Search">
+            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </button>
+          <input type="text" class="navbar-search-input" aria-label="Search products" placeholder="Search products..." oninput="handleSearchInput(this.value)" onkeydown="if(event.key==='Enter'){window.location.href='/shop.html?search='+this.value;}" />
+          <div class="search-results"></div>
+        </div>
+        <a href="/login.html" class="navbar-icon-btn" data-auth-link aria-label="Account"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg></a><a href="#" class="navbar-icon-btn" data-cart-toggle onclick="toggleCartDrawer(); return false;" aria-label="Open cart"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg><span class="cart-count" style="display:none">0</span></a><button type="button" class="navbar-toggle" onclick="toggleMobileMenu()" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button></div></div></nav>
+  <div class="mobile-menu"><a href="/index.html">Home</a><a href="/shop.html">Shop All</a><a href="/bundles.html">Bundles</a><a href="/learn.html">Learn</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/wishlist.html">Wishlist</a><a href="/login.html">Login</a></div>
+  <div class="cart-overlay"></div><div class="cart-drawer"><div class="cart-drawer-header"><h3>Your Cart</h3><button type="button" class="cart-drawer-close" onclick="toggleCartDrawer()" aria-label="Close cart">&times;</button></div><div class="cart-drawer-body"></div><div class="cart-drawer-footer"></div></div>
+
+  <main>
+  <div class="breadcrumb"><div class="container"><a href="/index.html">Home</a><span class="sep">/</span><span class="current">Return Policy</span></div></div>
+
+  <div class="container">
+    <div class="policy-page">
+      <span class="label-text">RCForge Policies</span>
+      <h1>Return Policy</h1>
+      <p class="last-updated">Last updated: August 6, 2026</p>
+      <div class="policy-content">
+        <h2>7-Day Return Window</h2>
+        <p>We accept returns within <strong>7 days</strong> from the date of delivery. Items must be unused, in original condition, and in original packaging with all accessories and documentation included.</p>
+
+        <h2>How to Initiate a Return</h2>
+        <ol>
+          <li>Email <a href="mailto:support@orenvamercantile.com">support@orenvamercantile.com</a> within 7 days of delivery with your order number and reason for return.</li>
+          <li>We will respond within 48 hours with a Return Merchandise Authorization (RMA) number and return shipping instructions.</li>
+          <li>Pack the item securely in its original packaging with the RMA number clearly marked on the outside.</li>
+          <li>Use only the authorized return address supplied with your RMA. Do not ship returns to the public business address unless support confirms it in writing.</li>
+        </ol>
+
+        <h2>Return Eligibility</h2>
+        <h3>Eligible Items</h3>
+        <ul>
+          <li>Unused tools in original packaging.</li>
+          <li>Unopened maintenance kits and bundles.</li>
+          <li>Storage products with tags attached.</li>
+          <li>Defective or damaged items (see below).</li>
+        </ul>
+
+        <h3>Non-Returnable Items</h3>
+        <ul>
+          <li>Items showing signs of use, modification, or damage caused by the customer.</li>
+          <li>Items returned after the 7-day window.</li>
+          <li>Final sale or clearance items.</li>
+          <li>Gift cards.</li>
+          <li>Opened cleaning chemicals or lubricants.</li>
+          <li>Custom or personalized items.</li>
+        </ul>
+
+        <h2>Defective or Damaged Items</h2>
+        <p>If you receive a defective or damaged item, contact us within 48 hours of delivery with photos of the damage. We will arrange a replacement or full refund at no cost to you, including return shipping.</p>
+
+        <h2>Return Shipping Costs</h2>
+        <ul>
+          <li><strong>Defective/damaged items:</strong> We cover return shipping.</li>
+          <li><strong>Buyer's remorse:</strong> Customer is responsible for return shipping costs.</li>
+          <li><strong>Wrong item received:</strong> We cover return shipping and send the correct item.</li>
+        </ul>
+        <p>We recommend using a trackable shipping method for returns. We are not responsible for items lost in transit.</p>
+
+        <h2>Return Processing</h2>
+        <ul>
+          <li>Once we receive your return, we will inspect it within 2-3 business days.</li>
+          <li>If approved, a refund will be processed within 5-7 business days to the original payment method.</li>
+          <li>You will receive an email confirmation when the refund is processed.</li>
+        </ul>
+
+        <h2>Exchanges</h2>
+        <p>We do not offer direct exchanges. To exchange an item, please return the original item for a refund and place a new order for the desired product.</p>
+
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:support@orenvamercantile.com">support@orenvamercantile.com</a></p>
+      </div>
+    </div>
+  </div>
+
+  </main>
+<footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="/index.html" class="navbar-logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 8h6l2 4h12l4 12H4V8z" stroke="#e10600" stroke-width="2" fill="none"/><circle cx="10" cy="24" r="3" fill="#e10600"/><circle cx="22" cy="24" r="3" fill="#e10600"/></svg>RC<span class="logo-accent">Forge</span></a><p>Tools, Gear & Accessories For RC Enthusiasts. Operated from Pocatello, Idaho, serving RC enthusiasts worldwide.</p></div>
+        <div class="footer-col"><h5>Shop</h5><a href="/shop.html">All Products</a><a href="/bundles.html">Bundles</a></div>
+        <div class="footer-col"><h5>Company</h5><a href="/about.html">About</a><a href="/contact.html">Contact</a></div>
+        <div class="footer-col"><h5>Support</h5><a href="/policies/returns.html">Returns</a><a href="/policies/shipping.html">Shipping</a><a href="/policies/warranty.html">Warranty</a><a href="/policies/faq.html">FAQ</a></div>
+        <div class="footer-col"><h5>Legal</h5><a href="/policies/privacy.html">Privacy Policy</a><a href="/policies/terms.html">Terms of Service</a><a href="/policies/cookie.html">Cookie Policy</a><a href="/policies/do-not-sell.html">Do Not Sell My Info</a><a href="/policies/accessibility.html">Accessibility</a></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 ORENVA MERCANTILE LLC. Pocatello, Idaho. All rights reserved.</p><div class="payment-icons" data-payment-icons></div></div>
+    </div>
+  </footer>
+  <script src="/assets/js/site-config.js"></script>
+  <script src="/assets/js/commerce.js"></script>
+  <script src="/assets/js/api.js"></script><script src="/assets/js/app.js"></script><script src="/assets/js/cart.js"></script><script src="/assets/js/animations.js"></script>
+  <script src="/assets/js/seo.js"></script>
+</body>
+</html>

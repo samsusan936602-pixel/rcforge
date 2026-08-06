@@ -330,7 +330,7 @@ test('analytics requires explicit accepted consent and configured ID', () => {
   assert.doesNotMatch(seoSource, /consent === 'declined'/);
 });
 
-test('site configuration defaults to safe demo mode', () => {
+test('site configuration exposes the verified public operator identity', () => {
   const configPath = path.join(
     projectRoot,
     'assets',
@@ -345,14 +345,67 @@ test('site configuration defaults to safe demo mode', () => {
   vm.runInContext(fs.readFileSync(configPath, 'utf8'), context);
 
   assert.equal(context.RCForgeConfig.demoMode, true);
-  assert.equal(context.RCForgeConfig.siteURL, '');
+  assert.equal(context.RCForgeConfig.brandName, 'RCForge');
+  assert.equal(context.RCForgeConfig.legalName, 'ORENVA MERCANTILE LLC');
+  assert.equal(context.RCForgeConfig.siteURL, 'https://orenvamercantile.com');
   assert.equal(context.RCForgeConfig.analyticsId, '');
-  assert.equal(context.RCForgeConfig.supportEmail, '');
+  assert.equal(
+    context.RCForgeConfig.supportEmail,
+    'support@orenvamercantile.com'
+  );
+  assert.equal(
+    context.RCForgeConfig.privacyEmail,
+    'support@orenvamercantile.com'
+  );
+  assert.equal(
+    context.RCForgeConfig.legalEmail,
+    'support@orenvamercantile.com'
+  );
   assert.equal(context.RCForgeConfig.telephone, '');
+  assert.equal(
+    context.RCForgeConfig.businessAddress.street,
+    '353 N 4th Ave Suite 100'
+  );
+  assert.equal(context.RCForgeConfig.businessAddress.city, 'Pocatello');
+  assert.equal(context.RCForgeConfig.businessAddress.state, 'ID');
+  assert.equal(context.RCForgeConfig.businessAddress.postalCode, '83201');
+  assert.equal(context.RCForgeConfig.businessAddress.county, 'Bannock County');
+  assert.equal(context.RCForgeConfig.businessAddress.country, 'US');
   assert.deepEqual(
     Array.from(context.RCForgeConfig.paymentMethods),
     ['visa', 'mastercard', 'amex', 'discover', 'paypal', 'applepay', 'googlepay']
   );
+});
+
+test('public pages use the verified operator and expose no private identity fields', () => {
+  const failures = [];
+
+  for (const htmlPath of getHtmlFiles()) {
+    const source = fs.readFileSync(htmlPath, 'utf8');
+    const relative = path.relative(projectRoot, htmlPath);
+
+    if (/RCForge, LLC|1625 Larimer|Denver, CO 80202|@rcforge\.com/i.test(source)) {
+      failures.push(`${relative}: stale company or contact information remains`);
+    }
+    if (/\b(?:SSN|EIN|credit score)\s*:/i.test(source)) {
+      failures.push(`${relative}: private identity field must not be public`);
+    }
+    if (source.includes('footer-bottom') && !/© 2026 ORENVA MERCANTILE LLC\. Pocatello, Idaho\./.test(source)) {
+      failures.push(`${relative}: footer does not identify the verified operator`);
+    }
+  }
+
+  const contactSource = fs.readFileSync(
+    path.join(projectRoot, 'contact.html'),
+    'utf8'
+  );
+  assert.match(contactSource, /support@orenvamercantile\.com/g);
+  assert.match(contactSource, /ORENVA MERCANTILE LLC/);
+  assert.match(contactSource, /353 N 4th Ave Suite 100/);
+  assert.match(contactSource, /Pocatello, ID 83201/);
+  assert.match(contactSource, /Bannock County/);
+  assert.doesNotMatch(contactSource, /\(720\) 555-0142/);
+  assert.deepEqual(failures, []);
 });
 
 test('shared navigation controls are keyboard and screen-reader accessible', () => {
@@ -445,9 +498,28 @@ test('SEO only emits deployment URLs from explicit configuration', () => {
 
   assert.doesNotMatch(seoSource, /og-default\.jpg/);
   assert.match(seoSource, /RCForgeConfig\?\.siteURL/);
+  assert.match(seoSource, /legalName/);
+  assert.doesNotMatch(seoSource, /RCForge, LLC/);
   assert.doesNotMatch(seoSource, /window\.location\.origin\s*\+\s*['"]\/assets\/images\/og-default/);
-  assert.doesNotMatch(robotsSource, /^Sitemap:\s*\//m);
+  assert.match(
+    robotsSource,
+    /^Sitemap: https:\/\/orenvamercantile\.com\/sitemap\.xml$/m
+  );
+  assert.match(sitemapSource, /<loc>https:\/\/orenvamercantile\.com\/<\/loc>/);
   assert.doesNotMatch(sitemapSource, /<loc>\//);
+});
+
+test('terms use the verified Idaho business venue', () => {
+  const source = fs.readFileSync(
+    path.join(projectRoot, 'policies', 'terms.html'),
+    'utf8'
+  );
+
+  assert.match(source, /laws of the State of Idaho/i);
+  assert.match(source, /Bannock County, Idaho/i);
+  assert.match(source, /Pocatello, Idaho/i);
+  assert.doesNotMatch(source, /Colorado limited liability company/i);
+  assert.doesNotMatch(source, /arbitration[^.]*Denver, Colorado/i);
 });
 
 test('responsive CSS constrains search, wishlist, and policy tables', () => {

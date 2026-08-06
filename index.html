@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RCForge | Tools, Gear & Accessories For RC Enthusiasts</title>
+  <meta name="description" content="Professional tools, storage & accessories for RC enthusiasts. Build, tune, and race with premium maintenance kits, repair tools, and racing gear.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <link rel="stylesheet" href="/assets/css/animations.css">
+  <link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a href="/index.html" class="navbar-logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 8h6l2 4h12l4 12H4V8z" stroke="#e10600" stroke-width="2" fill="none"/><circle cx="10" cy="24" r="3" fill="#e10600"/><circle cx="22" cy="24" r="3" fill="#e10600"/><path d="M10 12h4l2 4" stroke="#c0c0c8" stroke-width="1.5" fill="none"/></svg>
+        RC<span class="logo-accent">Forge</span>
+      </a>
+      <ul class="navbar-menu">
+        <li><a href="/index.html" class="active">Home</a></li>
+        <li class="has-dropdown">
+          <a href="/shop.html">Shop</a>
+          <div class="dropdown-menu">
+            <div class="dropdown-label">Categories</div>
+            <a href="/shop.html?category=maintenance">Maintenance</a>
+            <a href="/shop.html?category=storage">Storage</a>
+            <a href="/shop.html?category=racing">Racing</a>
+            <a href="/shop.html?category=car-accessories">RC Car Accessories</a>
+            <a href="/shop.html?category=plane-accessories">RC Plane Accessories</a>
+            <a href="/shop.html?category=boat-accessories">RC Boat Accessories</a>
+          </div>
+        </li>
+        <li><a href="/bundles.html">Bundles</a></li>
+        <li><a href="/learn.html">Learn</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/contact.html">Contact</a></li>
+      </ul>
+      <div class="navbar-actions">
+        <div class="navbar-search">
+          <button class="navbar-search-btn" onclick="toggleSearch()" title="Search">
+            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </button>
+          <input type="text" class="navbar-search-input" aria-label="Search products" placeholder="Search products..." oninput="handleSearchInput(this.value)" onkeydown="if(event.key==='Enter'){window.location.href='/shop.html?search='+this.value;}" />
+          <div class="search-results"></div>
+        </div>
+        <a href="/login.html" class="navbar-icon-btn" data-auth-link title="Account" aria-label="Account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+        </a>
+        <a href="#" class="navbar-icon-btn" data-cart-toggle title="Cart" onclick="toggleCartDrawer(); return false;" aria-label="Open cart">
+          <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          <span class="cart-count" style="display:none">0</span>
+        </a>
+        <button type="button" class="navbar-toggle" onclick="toggleMobileMenu()" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Mobile Menu ===== -->
+  <div class="mobile-menu">
+    <a href="/index.html">Home</a>
+    <a href="/shop.html">Shop All</a>
+    <a href="/shop.html?category=maintenance">Maintenance</a>
+    <a href="/shop.html?category=storage">Storage</a>
+    <a href="/shop.html?category=racing">Racing</a>
+    <a href="/shop.html?category=car-accessories">RC Car Accessories</a>
+    <a href="/shop.html?category=plane-accessories">RC Plane Accessories</a>
+    <a href="/shop.html?category=boat-accessories">RC Boat Accessories</a>
+    <a href="/bundles.html">Bundles</a>
+    <a href="/learn.html">Learn</a>
+    <a href="/about.html">About</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/wishlist.html">Wishlist</a><a href="/login.html">Login / Register</a>
+  </div>
+
+  <!-- ===== Cart Drawer ===== -->
+  <div class="cart-overlay"></div>
+  <div class="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>Your Cart</h3>
+      <button type="button" class="cart-drawer-close" onclick="toggleCartDrawer()" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-drawer-body"></div>
+    <div class="cart-drawer-footer"></div>
+  </div>
+
+  <!-- ===== Hero ===== -->
+  <main>
+<section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-img" id="heroBg" style="background-image: url('/assets/images/products/rcf_rcf_013.jpg');"></div>
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-bg-grid"></div>
+      <div class="hero-bg-carbon"></div>
+    </div>
+    <div class="scan-line"></div>
+    <div class="particles"></div>
+    <div class="hero-content">
+      <div class="hero-label">RC Performance & Maintenance</div>
+      <h1>
+        Built For RC<br>
+        <span class="hero-line-2">Enthusiasts</span>
+      </h1>
+      <p class="hero-subtitle">
+        Professional tools, storage & accessories for every build.
+        From garage to track, we've got your RC maintenance covered.
+      </p>
+      <div class="hero-actions">
+        <a href="/shop.html" class="btn btn-primary btn-lg btn-shine">Explore Gear</a>
+        <a href="/bundles.html" class="btn btn-outline btn-lg">Shop Bundles</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="stat-num"><span data-counter="80">0</span>+</div>
+          <div class="stat-label">Products</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num"><span data-counter="15">0</span>K+</div>
+          <div class="stat-label">Enthusiasts Served</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num"><span data-counter="4">0</span>.9★</div>
+          <div class="stat-label">Average Rating</div>
+        </div>
+        <div class="hero-stat">
+          <div class="stat-num">$<span data-counter="99">0</span></div>
+          <div class="stat-label">Starting Kits</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Four Category Entries ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="label-text">Explore Categories</span>
+        <h2>Everything For Your Build</h2>
+        <p>From maintenance essentials to racing gear — we cover the full RC ecosystem.</p>
+      </div>
+      <div class="category-grid">
+        <a href="/shop.html?category=maintenance" class="category-card scroll-reveal metal-shine">
+          <div class="cat-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z"/></svg>
+          </div>
+          <h3>Maintenance</h3>
+          <p>Cleaning tools, repair kits, work mats — everything to keep your RC running peak.</p>
+          <span class="cat-link">Browse Tools →</span>
+        </a>
+        <a href="/shop.html?category=storage" class="category-card scroll-reveal metal-shine">
+          <div class="cat-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+          </div>
+          <h3>Storage</h3>
+          <p>Vehicle cases, parts organizers, battery management — protect your investment.</p>
+          <span class="cat-link">Browse Storage →</span>
+        </a>
+        <a href="/shop.html?category=racing" class="category-card scroll-reveal metal-shine">
+          <div class="cat-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l3-9h12l3 9M3 12v6a1 1 0 001 1h2a1 1 0 001-1v-1m-4-4h16m-4 4v1a1 1 0 001 1h2a1 1 0 001-1v-6M7 18h10"/></svg>
+          </div>
+          <h3>Racing Gear</h3>
+          <p>Track accessories, pit setup, transport bags — gear up for race day.</p>
+          <span class="cat-link">Browse Racing →</span>
+        </a>
+        <a href="/shop.html?category=car-accessories" class="category-card scroll-reveal metal-shine">
+          <div class="cat-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+          </div>
+          <h3>Workshop Setup</h3>
+          <p>Pit tables, tool holders, parts trays — build your ultimate RC workspace.</p>
+          <span class="cat-link">Browse Workshop →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Best Sellers ===== -->
+  <section class="section best-sellers">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="label-text">Top Rated</span>
+        <h2>Best Sellers</h2>
+        <p>Trusted by thousands of RC enthusiasts worldwide.</p>
+      </div>
+      <div class="best-sellers-grid" id="bestSellersGrid">
+        <div class="skeleton" style="aspect-ratio: 1; border-radius: 8px;"></div>
+        <div class="skeleton" style="aspect-ratio: 1; border-radius: 8px;"></div>
+        <div class="skeleton" style="aspect-ratio: 1; border-radius: 8px;"></div>
+        <div class="skeleton" style="aspect-ratio: 1; border-radius: 8px;"></div>
+        <div class="skeleton" style="aspect-ratio: 1; border-radius: 8px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== From Garage To Track ===== -->
+  <section class="section garage-track">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="label-text">The RCForge Journey</span>
+        <h2>From Garage To Track</h2>
+        <p>Every great build starts with the right tools. Here's how we support your journey.</p>
+      </div>
+      <div class="gt-timeline">
+        <div class="gt-step scroll-reveal">
+          <div class="gt-step-num">01</div>
+          <h4>Purchase</h4>
+          <p>Find the perfect RC vehicle and accessories to start your journey.</p>
+        </div>
+        <div class="gt-step scroll-reveal">
+          <div class="gt-step-num">02</div>
+          <h4>Maintain</h4>
+          <p>Keep your rig running peak with professional maintenance tools.</p>
+        </div>
+        <div class="gt-step scroll-reveal">
+          <div class="gt-step-num">03</div>
+          <h4>Upgrade</h4>
+          <p>Install performance parts and customize your build for the track.</p>
+        </div>
+        <div class="gt-step scroll-reveal">
+          <div class="gt-step-num">04</div>
+          <h4>Race</h4>
+          <p>Hit the track with confidence. Your gear is dialed. Time to win.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Newsletter ===== -->
+  <section class="section newsletter">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="label-text">Stay Connected</span>
+        <h2>Join The Forge</h2>
+        <p>Get maintenance tips, new product alerts, and exclusive deals.</p>
+      </div>
+      <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="your@email.com" aria-label="Email address" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  </main>
+<footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/index.html" class="navbar-logo">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 8h6l2 4h12l4 12H4V8z" stroke="#e10600" stroke-width="2" fill="none"/><circle cx="10" cy="24" r="3" fill="#e10600"/><circle cx="22" cy="24" r="3" fill="#e10600"/></svg>
+            RC<span class="logo-accent">Forge</span>
+          </a>
+          <p>Tools, Gear & Accessories For RC Enthusiasts. Operated from Pocatello, Idaho, serving RC enthusiasts worldwide.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Shop</h5>
+          <a href="/shop.html?category=maintenance">Maintenance</a>
+          <a href="/shop.html?category=storage">Storage</a>
+          <a href="/shop.html?category=racing">Racing</a>
+          <a href="/shop.html?category=car-accessories">Car Accessories</a>
+          <a href="/bundles.html">Bundles</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="/about.html">About Us</a>
+          <a href="/contact.html">Contact</a>
+          <a href="/learn.html">Learn</a>
+        </div>
+        <div class="footer-col">
+          <h5>Support</h5>
+          <a href="/policies/returns.html">Returns</a>
+          <a href="/policies/shipping.html">Shipping</a>
+          <a href="/policies/warranty.html">Warranty</a>
+          <a href="/policies/faq.html">FAQ</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="/policies/privacy.html">Privacy Policy</a>
+          <a href="/policies/terms.html">Terms of Service</a>
+          <a href="/policies/cookie.html">Cookie Policy</a>
+          <a href="/policies/do-not-sell.html">Do Not Sell My Info</a>
+          <a href="/policies/accessibility.html">Accessibility</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 ORENVA MERCANTILE LLC. Pocatello, Idaho. All rights reserved.</p>
+        <div class="payment-icons" data-payment-icons></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/site-config.js"></script>
+
+  <script src="/assets/js/commerce.js"></script>
+
+  <script src="/assets/js/api.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script src="/assets/js/cart.js"></script>
+  <script src="/assets/js/animations.js"></script>
+  <script src="/assets/js/seo.js"></script>
+  <script>
+    // Load best sellers
+    async function loadBestSellers() {
+      const grid = document.getElementById('bestSellersGrid');
+      grid.className = 'product-grid';
+      const { products } = await RCForgeAPI.request('/products', {
+        params: { sort: 'rating', limit: 5 }
+      });
+      grid.innerHTML = products.map(renderProductCard).join('');
+      initScrollReveal();
+    }
+
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const input = e.target.querySelector('input');
+      RCForgeAPI.request('/newsletter/subscribe', {
+        method: 'POST',
+        body: { email: input.value }
+      }).then(result => {
+        showToast(result.message || 'Demo only — no subscription was created.', result.success ? 'success' : 'error');
+      }).catch(error => {
+        showToast('Unable to process the form: ' + error.message, 'error');
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', loadBestSellers);
+  </script>
+</body>
+</html>

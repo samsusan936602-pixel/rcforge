@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility Statement | RCForge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/main.css"><link rel="stylesheet" href="/assets/css/animations.css"><link rel="stylesheet" href="/assets/css/responsive.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔧</text></svg>">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <nav class="navbar" id="navbar"><div class="navbar-inner"><a href="/index.html" class="navbar-logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 8h6l2 4h12l4 12H4V8z" stroke="#e10600" stroke-width="2" fill="none"/><circle cx="10" cy="24" r="3" fill="#e10600"/><circle cx="22" cy="24" r="3" fill="#e10600"/></svg>RC<span class="logo-accent">Forge</span></a><ul class="navbar-menu"><li><a href="/index.html">Home</a></li><li class="has-dropdown"><a href="/shop.html">Shop</a><div class="dropdown-menu"><div class="dropdown-label">Categories</div><a href="/shop.html?category=maintenance">Maintenance</a><a href="/shop.html?category=storage">Storage</a><a href="/shop.html?category=racing">Racing</a><a href="/shop.html?category=car-accessories">RC Car Accessories</a><a href="/shop.html?category=plane-accessories">RC Plane Accessories</a><a href="/shop.html?category=boat-accessories">RC Boat Accessories</a></div></li><li><a href="/bundles.html">Bundles</a></li><li><a href="/learn.html">Learn</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li></ul><div class="navbar-actions"><div class="navbar-search"><button class="navbar-search-btn" onclick="toggleSearch()" title="Search"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></button><input type="text" class="navbar-search-input" aria-label="Search products" placeholder="Search products..." oninput="handleSearchInput(this.value)" /><div class="search-results"></div></div><a href="/login.html" class="navbar-icon-btn" data-auth-link aria-label="Account"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg></a><a href="#" class="navbar-icon-btn" data-cart-toggle onclick="toggleCartDrawer(); return false;" aria-label="Open cart"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg><span class="cart-count" style="display:none">0</span></a><button type="button" class="navbar-toggle" onclick="toggleMobileMenu()" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button></div></div></nav>
+  <div class="mobile-menu"><a href="/index.html">Home</a><a href="/shop.html">Shop All</a><a href="/shop.html?category=maintenance">Maintenance</a><a href="/shop.html?category=storage">Storage</a><a href="/shop.html?category=racing">Racing</a><a href="/bundles.html">Bundles</a><a href="/learn.html">Learn</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/wishlist.html">Wishlist</a><a href="/login.html">Login / Register</a></div>
+  <div class="cart-overlay"></div><div class="cart-drawer"><div class="cart-drawer-header"><h3>Your Cart</h3><button type="button" class="cart-drawer-close" onclick="toggleCartDrawer()" aria-label="Close cart">&times;</button></div><div class="cart-drawer-body"></div><div class="cart-drawer-footer"></div></div>
+
+  <main>
+  <div class="breadcrumb"><div class="container"><a href="/index.html">Home</a><span class="sep">/</span><span class="current">Accessibility Statement</span></div></div>
+
+  <div class="container">
+    <div class="policy-page">
+      <span class="label-text">RCForge Policies</span>
+      <h1>Accessibility Statement</h1>
+      <p class="last-updated">Last updated: August 6, 2026</p>
+      <div class="policy-content">
+        <p>ORENVA MERCANTILE LLC is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards.</p>
+
+        <h2>1. Conformance Status</h2>
+        <p>We aim to conform to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA. These guidelines explain how to make web content more accessible to people with disabilities, including visual, auditory, cognitive, and motor impairments.</p>
+        <p>We have taken the following measures to ensure accessibility:</p>
+        <ul>
+          <li>Include accessibility as part of our design and development process.</li>
+          <li>Provide keyboard navigation for all interactive elements.</li>
+          <li>Maintain a logical reading order and clear heading hierarchy.</li>
+          <li>Ensure sufficient color contrast ratios (minimum 4.5:1 for normal text).</li>
+          <li>Provide alt text for all product images.</li>
+          <li>Support screen reader compatibility through ARIA labels and semantic HTML.</li>
+          <li>Ensure all forms have proper labels and error messaging.</li>
+          <li>Respect the <code>prefers-reduced-motion</code> media query for users sensitive to animation.</li>
+        </ul>
+
+        <h2>2. Keyboard Navigation</h2>
+        <p>Our website is fully navigable using keyboard controls:</p>
+        <ul>
+          <li><strong>Tab:</strong> Move forward through interactive elements.</li>
+          <li><strong>Shift + Tab:</strong> Move backward through interactive elements.</li>
+          <li><strong>Enter/Space:</strong> Activate buttons and links.</li>
+          <li><strong>Escape:</strong> Close modals, menus, and search overlays.</li>
+          <li>Focus indicators are visible on all interactive elements.</li>
+        </ul>
+
+        <h2>3. Screen Reader Compatibility</h2>
+        <p>We support major screen readers including:</p>
+        <ul>
+          <li>NVDA (Windows)</li>
+          <li>JAWS (Windows)</li>
+          <li>VoiceOver (macOS and iOS)</li>
+          <li>TalkBack (Android)</li>
+        </ul>
+        <p>Our pages use semantic HTML5 elements (nav, main, section, article, footer) and ARIA landmarks to provide structural information to assistive technologies.</p>
+
+        <h2>4. Color and Contrast</h2>
+        <p>We design with accessibility in mind:</p>
+        <ul>
+          <li>Minimum color contrast ratio of 4.5:1 for body text.</li>
+          <li>Minimum color contrast ratio of 3:1 for large text and user interface components.</li>
+          <li>Information is not conveyed by color alone — text labels and icons accompany color-coded elements.</li>
+          <li>Dark mode design with high-contrast text (white on near-black background).</li>
+        </ul>
+
+        <h2>5. Images and Media</h2>
+        <ul>
+          <li>All product images include descriptive alt text.</li>
+          <li>Decorative images use empty alt attributes (alt="").</li>
+          <li>Icons include ARIA labels for screen readers.</li>
+          <li>Payment method icons have descriptive titles.</li>
+        </ul>
+
+        <h2>6. Forms</h2>
+        <ul>
+          <li>All form fields have associated <code>&lt;label&gt;</code> elements.</li>
+          <li>Required fields are marked with both an asterisk (*) and <code>aria-required="true"</code>.</li>
+          <li>Error messages are announced via <code>aria-live</code> regions.</li>
+          <li>Form validation errors are descriptive and actionable.</li>
+        </ul>
+
+        <h2>7. Third-Party Content</h2>
+        <p>Our website loads Google Fonts and displays locally hosted payment-brand images. The demo storefront does not embed a live payment-provider widget. We work to keep all visible content accessible regardless of its source.</p>
+
+        <h2>8. Known Limitations</h2>
+        <p>Despite our best efforts, some content may not be fully accessible:</p>
+        <ul>
+          <li>Some product images may not have detailed alt text (we are working to improve this).</li>
+          <li>The cart drawer animation may not respect all reduced-motion preferences on older browsers.</li>
+          <li>Video content on the Learn page (if added in the future) will require captions.</li>
+        </ul>
+
+        <h2>9. Assistive Technology Support</h2>
+        <p>If you use assistive technology and experience difficulty accessing our website, please contact us. We will work with you to provide the information, item, or transaction you seek through a communication method that is accessible to you.</p>
+
+        <h2>10. Feedback</h2>
+        <p>We welcome your feedback on the accessibility of our website:</p>
+        <ul>
+          <li>Email: <a href="mailto:support@orenvamercantile.com">support@orenvamercantile.com</a></li>
+          <li>Mail: ORENVA MERCANTILE LLC, Attn: Accessibility, 353 N 4th Ave Suite 100, Pocatello, ID 83201</li>
+        </ul>
+        <p>We aim to respond to accessibility feedback within 2 business days.</p>
+
+        <h2>11. Compliance with the Americans with Disabilities Act (ADA)</h2>
+        <p>ORENVA MERCANTILE LLC is committed to compliance with Title III of the Americans with Disabilities Act (ADA) and applicable state accessibility laws. We continuously audit our digital properties for ADA compliance and address identified issues promptly.</p>
+
+        <h2>12. Updates to This Statement</h2>
+        <p>We may update this Accessibility Statement as we improve our website's accessibility features. The "Last updated" date will reflect the most recent changes.</p>
+
+        <h2>13. Contact</h2>
+        <p><strong>ORENVA MERCANTILE LLC</strong><br>353 N 4th Ave Suite 100<br>Pocatello, ID 83201<br>Bannock County<br>Email: <a href="mailto:support@orenvamercantile.com">support@orenvamercantile.com</a></p>
+      </div>
+    </div>
+  </div>
+
+  </main>
+<footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><a href="/index.html" class="navbar-logo"><svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 8h6l2 4h12l4 12H4V8z" stroke="#e10600" stroke-width="2" fill="none"/><circle cx="10" cy="24" r="3" fill="#e10600"/><circle cx="22" cy="24" r="3" fill="#e10600"/></svg>RC<span class="logo-accent">Forge</span></a><p>Tools, Gear & Accessories For RC Enthusiasts. Operated from Pocatello, Idaho, serving RC enthusiasts worldwide.</p></div>
+        <div class="footer-col"><h5>Shop</h5><a href="/shop.html">All Products</a><a href="/bundles.html">Bundles</a></div>
+        <div class="footer-col"><h5>Company</h5><a href="/about.html">About</a><a href="/contact.html">Contact</a></div>
+        <div class="footer-col"><h5>Support</h5><a href="/policies/returns.html">Returns</a><a href="/policies/shipping.html">Shipping</a><a href="/policies/warranty.html">Warranty</a><a href="/policies/faq.html">FAQ</a></div>
+        <div class="footer-col"><h5>Legal</h5><a href="/policies/privacy.html">Privacy Policy</a><a href="/policies/terms.html">Terms of Service</a><a href="/policies/cookie.html">Cookie Policy</a><a href="/policies/do-not-sell.html">Do Not Sell My Info</a><a href="/policies/accessibility.html">Accessibility</a></div>
+      </div>
+      <div class="footer-bottom"><p>© 2026 ORENVA MERCANTILE LLC. Pocatello, Idaho. All rights reserved.</p><div class="payment-icons" data-payment-icons></div></div>
+    </div>
+  </footer>
+  <script src="/assets/js/site-config.js"></script>
+  <script src="/assets/js/commerce.js"></script>
+  <script src="/assets/js/api.js"></script><script src="/assets/js/app.js"></script><script src="/assets/js/cart.js"></script><script src="/assets/js/animations.js"></script>
+  <script src="/assets/js/seo.js"></script>
+</body>
+</html>

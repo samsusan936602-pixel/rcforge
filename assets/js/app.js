@@ -465,7 +465,7 @@ function showDemoBanner() {
   const banner = document.createElement('div');
   banner.className = 'demo-site-banner';
   banner.setAttribute('role', 'status');
-  banner.textContent = 'Demo storefront — no real orders, payments, messages, privacy requests, warranties, or shipments are processed. Policies and contact details are placeholders pending operator verification.';
+  banner.textContent = 'Demo storefront — no real orders, payments, form messages, privacy requests, warranties, or shipments are processed. Verified business contact details are provided for direct support.';
   main.prepend(banner);
 }
 
