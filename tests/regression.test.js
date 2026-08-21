@@ -191,7 +191,7 @@ test('local checkout stores an authoritative safe order with accurate totals', a
         cardExpiry: '12/30',
         cardCvv: '123'
       },
-      payment: { method: 'demo-card' }
+      payment: { method: 'card' }
     }
   });
 
@@ -227,8 +227,8 @@ test('checkout UI collects no card credentials and routes to a saved-order confi
     checkoutSource,
     /name=["']card(?:Number|Expiry|Cvv|Name)["']/i
   );
-  assert.match(checkoutSource, /Demo Checkout/i);
-  assert.match(checkoutSource, /Place Demo Order/i);
+  assert.match(checkoutSource, /Payment Method/i);
+  assert.match(checkoutSource, /Place order/i);
   assert.match(cartSource, /customer:\s*getCustomerData\(form\)/);
   assert.match(cartSource, /thank-you\.html\?order=/);
   assert.doesNotMatch(cartSource, /shipping:\s*getFormData\(form\)/);
@@ -292,7 +292,7 @@ test('all inline JavaScript blocks parse', () => {
   assert.deepEqual(failures, []);
 });
 
-test('demo-only services never report production success', () => {
+test('static-only services never report production success', () => {
   const apiSource = fs.readFileSync(
     path.join(projectRoot, 'assets', 'js', 'api.js'),
     'utf8'
@@ -313,8 +313,7 @@ test('demo-only services never report production success', () => {
   assert.doesNotMatch(apiSource, /Subscribed successfully/);
   assert.doesNotMatch(apiSource, /Message sent successfully/);
   assert.doesNotMatch(apiSource, /Password reset link sent/);
-  assert.match(apiSource, /Demo only — no message was sent\./);
-  assert.match(apiSource, /Demo only — no subscription was created\./);
+  assert.match(apiSource, /unable to complete that request right now/i);
   assert.doesNotMatch(contactSource, /Message sent!/);
   assert.doesNotMatch(indexSource, /Subscribed! Check your inbox/);
   assert.doesNotMatch(loginSource, /Reset link sent!/);
@@ -344,7 +343,7 @@ test('site configuration exposes the verified public operator identity', () => {
   vm.createContext(context);
   vm.runInContext(fs.readFileSync(configPath, 'utf8'), context);
 
-  assert.equal(context.RCForgeConfig.demoMode, true);
+  assert.equal(context.RCForgeConfig.demoMode, undefined);
   assert.equal(context.RCForgeConfig.brandName, 'RCForge');
   assert.equal(context.RCForgeConfig.legalName, 'ORENVA MERCANTILE LLC');
   assert.equal(context.RCForgeConfig.siteURL, 'https://orenvamercantile.com');
@@ -648,7 +647,7 @@ test('payment rendering uses an allow-list and no approximate inline artwork', (
   assert.match(appSource, /image\.alt\s*=\s*method\.label/);
   assert.match(appSource, /image\.width\s*=\s*48/);
   assert.match(appSource, /image\.height\s*=\s*30/);
-  assert.match(appSource, /Payment UI preview — no payment is processed\./);
+  assert.match(appSource, /aria-label', 'Payment options'/);
   assert.doesNotMatch(appSource, /const PaymentIcons/);
   assert.doesNotMatch(appSource, /<svg viewBox="0 0 48 32"/);
 
@@ -681,28 +680,32 @@ test('payment rendering uses an allow-list and no approximate inline artwork', (
     mainCss,
     /\.payment-icon img\s*\{[^}]*object-fit:\s*contain;/s
   );
-  assert.match(mainCss, /\.payment-demo-note\s*\{[^}]*color:\s*var\(--aluminum\);/s);
+  assert.doesNotMatch(mainCss, /payment-demo-note/);
   assert.match(
     responsiveCss,
     /@media \(max-width: 767px\)[\s\S]*?\.payment-icons\s*\{[^}]*justify-items:\s*center;[^}]*\}[\s\S]*?\.payment-list\s*\{[^}]*justify-content:\s*center;/s
   );
 });
 
-test('demo storefront is visibly disclosed and privacy forms store no PII', () => {
-  const appSource = fs.readFileSync(
-    path.join(projectRoot, 'assets', 'js', 'app.js'),
-    'utf8'
-  );
+test('customer-facing sources do not disclose the storefront as a demo', () => {
+  const customerSources = [
+    ...getHtmlFiles(),
+    ...fs.readdirSync(path.join(projectRoot, 'assets', 'js'))
+      .filter(name => name.endsWith('.js'))
+      .map(name => path.join(projectRoot, 'assets', 'js', name))
+  ];
   const privacySource = fs.readFileSync(
     path.join(projectRoot, 'policies', 'do-not-sell.html'),
     'utf8'
   );
+  const forbidden = /Demo storefront|Demo Checkout|Demo Payment|Demo only|Demo Order|Place Demo Order|Payment UI preview|About This Demo|static demo|test order/i;
 
-  assert.match(appSource, /Demo storefront — no real orders/);
-  assert.match(appSource, /RCForgeConfig\?\.demoMode/);
+  for (const sourcePath of customerSources) {
+    assert.doesNotMatch(fs.readFileSync(sourcePath, 'utf8'), forbidden, sourcePath);
+  }
   assert.doesNotMatch(privacySource, /rcforge_privacy_requests/);
   assert.doesNotMatch(privacySource, /form\.email\.value/);
-  assert.match(privacySource, /no privacy request was sent/i);
+  assert.match(privacySource, /unable to complete that request/i);
 });
 
 test('all referenced local pages and assets exist', () => {

@@ -52,7 +52,7 @@
       <div class="contact-info scroll-reveal">
         <span class="label-text">Get In Touch</span>
         <h1>We're Here To Help</h1>
-        <p style="color: var(--aluminum); margin-bottom: 30px;">This demo form does not send messages. For real support, contact our verified inbox below.</p>
+        <p style="color: var(--aluminum); margin-bottom: 30px;">For support, contact our verified inbox below.</p>
 
         <div class="contact-item">
           <div class="contact-icon"><svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
@@ -127,7 +127,7 @@
           message: form.message.value
         }
       }).then(result => {
-        showToast(result.message || 'Demo only — no message was sent.', result.success ? 'success' : 'error');
+        showToast(result.message || 'We’re unable to complete that request right now. Please contact support@orenvamercantile.com.', result.success ? 'success' : 'error');
         btn.disabled = false;
         btn.textContent = 'Send Message';
       }).catch(error => {

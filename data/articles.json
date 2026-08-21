@@ -1,0 +1,87 @@
+{
+  "rc-maintenance-guide": {
+    "cat": "Maintenance",
+    "title": "The Ultimate RC Maintenance Guide",
+    "author": "RCForge Team",
+    "date": "March 1, 2026",
+    "readTime": "8 min read",
+    "img": "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=800&q=80",
+    "sections": [
+      { "h": "Why Maintenance Matters", "p": "RC vehicles are precision machines. Dust, dirt, and moisture are the enemies of bearings, gears, and electronics. A regular maintenance routine not only extends the life of your vehicle but also improves performance on the track." },
+      { "h": "Essential Tools", "p": "Before you start, make sure you have these essential tools: Hex driver set (1.5mm - 5mm), Precision screwdriver set, RC cleaning brush and air blower, Repair mat with parts organization, Tweezers for small parts, Battery voltage checker." },
+      { "h": "Post-Run Checklist", "p": "After every run, take 10 minutes to perform these steps: Remove dirt and debris with a brush and air blower. Check for loose screws and tighten as needed. Inspect tires for wear and damage. Check suspension arms for cracks. Disconnect and store batteries properly." },
+      { "h": "Deep Maintenance (Monthly)", "p": "Once a month, perform a more thorough maintenance session: Full tear-down and cleaning of drivetrain. Re-grease differential and bearings. Check and adjust gear mesh. Inspect electronics for damage. Tighten all screws to spec." },
+      { "h": "Storage Tips", "p": "Proper storage is just as important as maintenance. Use dedicated cases for your vehicles, organize small parts in compartment boxes, and never store LiPo batteries fully charged or fully depleted." },
+      { "h": "Conclusion", "p": "Consistent maintenance is what separates a vehicle that lasts seasons from one that breaks after a few runs. Invest in quality tools, establish a routine, and your RC will reward you with reliable performance." }
+    ]
+  },
+  "rc-setup-tutorials": {
+    "cat": "Setup",
+    "title": "Building Your First RC Workbench",
+    "author": "RCForge Team",
+    "date": "March 5, 2026",
+    "readTime": "6 min read",
+    "img": "https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=800&q=80",
+    "sections": [
+      { "h": "Planning Your Space", "p": "A dedicated RC workspace starts with good planning. You need a flat surface at least 24 x 18 inches, good lighting, and power outlets for charging and soldering." },
+      { "h": "Essential Workbench Items", "p": "Anti-slip repair mat with parts compartments. Magnetic parts tray for screws. Adjustable LED work light. Power strip with surge protection. Pegboard for tool storage." },
+      { "h": "Tool Organization", "p": "Keep your most-used tools within arm's reach. Use magnetic strips for hex drivers and screwdrivers. Compartment boxes for screws, nuts, and washers. Label everything." },
+      { "h": "Lighting Matters", "p": "Good lighting prevents lost screws and improper assembly. Use a combination of overhead lighting and a focused LED work light that can be positioned exactly where you need it." }
+    ]
+  },
+  "rc-racing-tips": {
+    "cat": "Racing",
+    "title": "10 Tips To Improve Your Lap Times",
+    "author": "RCForge Team",
+    "date": "March 10, 2026",
+    "readTime": "5 min read",
+    "img": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=800&q=80",
+    "sections": [
+      { "h": "Tire Preparation", "p": "The right tires make the biggest difference. Clean tires between runs, apply tire compound correctly, and always have a spare set tuned for the track conditions." },
+      { "h": "Suspension Tuning", "p": "Start with factory settings and make one change at a time. Adjust shock oil weight, spring rates, and ride height based on track surface and layout." },
+      { "h": "Driving Technique", "p": "Smooth is fast. Brake before corners, not in them. Accelerate out of corners progressively. Learn the racing line and stick to it." },
+      { "h": "Setup Notes", "p": "Keep a setup logbook. Record every change and its effect. This data is invaluable for future races at the same track." }
+    ]
+  },
+  "rc-beginner-tools": {
+    "cat": "Beginner",
+    "title": "Essential Tools Every RC Beginner Needs",
+    "author": "RCForge Team",
+    "date": "March 15, 2026",
+    "readTime": "7 min read",
+    "img": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=800&q=80",
+    "sections": [
+      { "h": "Start With The Basics", "p": "You don't need every tool on day one. Start with a quality hex driver set, a good screwdriver kit, and a cleaning brush. Add specialized tools as your skills grow." },
+      { "h": "Hex Drivers", "p": "The most-used tool in RC. Invest in a quality S2 steel set with sizes 1.5mm, 2.0mm, 2.5mm, and 3.0mm. Ball-end drivers let you work at angles." },
+      { "h": "Repair Mat", "p": "An anti-slip silicone mat with parts compartments prevents lost screws and keeps your workspace organized. It's the best $40 you'll spend." },
+      { "h": "Parts Storage", "p": "A compartment box with adjustable dividers keeps screws and small parts sorted by size and type. Label each compartment for quick access." }
+    ]
+  },
+  "rc-storage-ideas": {
+    "cat": "Storage",
+    "title": "Smart Storage Solutions For RC Gear",
+    "author": "RCForge Team",
+    "date": "March 20, 2026",
+    "readTime": "6 min read",
+    "img": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80",
+    "sections": [
+      { "h": "Vehicle Storage", "p": "Protect your investment with dedicated carrying cases. Hard-shell cases with foam inserts prevent damage during transport and storage." },
+      { "h": "Parts Organization", "p": "Use stackable compartment cases for screws, nuts, and washers. Color-code by vehicle or category for quick identification at the track." },
+      { "h": "Battery Safety", "p": "LiPo batteries require fireproof storage. Use fireproof bags or boxes rated to at least 1000F. Never store fully charged or depleted." }
+    ]
+  },
+  "rc-battery-safety": {
+    "cat": "Safety",
+    "title": "LiPo Battery Storage & Safety Guide",
+    "author": "RCForge Team",
+    "date": "March 25, 2026",
+    "readTime": "9 min read",
+    "img": "https://images.unsplash.com/photo-1585421514738-01798e348b17?w=800&q=80",
+    "sections": [
+      { "h": "Understanding LiPo Batteries", "p": "Lithium Polymer batteries offer high energy density but require careful handling. Understanding voltage, capacity, and C-rating is essential for safe operation." },
+      { "h": "Storage Voltage", "p": "Always store LiPo batteries at storage voltage (3.8V per cell). Use a charger with storage mode, or check voltage with a cell checker before storage." },
+      { "h": "Fireproof Storage", "p": "Store batteries in fireproof bags or metal boxes. Keep them in a cool, dry place away from flammable materials. Never leave charging unattended." },
+      { "h": "Transport Safety", "p": "Use fireproof transport bags when traveling to the track. Never pack LiPo batteries in checked luggage when flying." }
+    ]
+  }
+}

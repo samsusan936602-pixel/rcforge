@@ -132,7 +132,6 @@
   .footer-bottom { flex-direction: column; text-align: center; }
   .payment-icons { justify-items: center; }
   .payment-list { justify-content: center; }
-  .payment-demo-note { text-align: center; }
   
   /* About */
   .about-hero h1 { font-size: 2rem; }

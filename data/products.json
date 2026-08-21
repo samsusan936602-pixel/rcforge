@@ -1,0 +1,3019 @@
+[
+  {
+    "id": "rcf-001",
+    "sku": "RCF-MAI-001",
+    "name": "RC Cleaning Brush Set",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 19.99,
+    "oldPrice": 24.99,
+    "rating": 4.8,
+    "reviewCount": 342,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_001.jpg"
+    ],
+    "description": "Professional-grade rc cleaning brush set designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Bristle Type": "Soft/Nylon",
+      "Pieces": "4",
+      "Handle": "Anti-slip rubber",
+      "Weight": "120g"
+    },
+    "stock": 15,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-002",
+    "sku": "RCF-MAI-002",
+    "name": "Air Blower Dust Remover",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 24.99,
+    "rating": 4.7,
+    "reviewCount": 218,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_002.webp"
+    ],
+    "description": "Professional-grade air blower dust remover designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Pressure": "High-velocity",
+      "Material": "Silicone bulb",
+      "Nozzle": "Interchangeable",
+      "Weight": "180g"
+    },
+    "stock": 22,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-003",
+    "sku": "RCF-MAI-003",
+    "name": "RC Cleaning Kit Pro",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 44.99,
+    "oldPrice": 54.99,
+    "rating": 4.9,
+    "reviewCount": 156,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_003.jpg"
+    ],
+    "description": "Professional-grade rc cleaning kit pro designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Includes": "Brush, blower, cloth, spray",
+      "Pieces": "8",
+      "Case": "Zippered organizer",
+      "Weight": "450g"
+    },
+    "stock": 29,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-004",
+    "sku": "RCF-MAI-004",
+    "name": "Tire Cleaner & Conditioner",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 15.99,
+    "rating": 4.5,
+    "reviewCount": 98,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_004_source.webp"
+    ],
+    "description": "Professional-grade tire cleaner & conditioner designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Volume": "8 oz",
+      "Type": "Spray",
+      "Safe for": "Rubber, foam",
+      "Scent": "Mild"
+    },
+    "stock": 36,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-005",
+    "sku": "RCF-MAI-005",
+    "name": "Motor Cleaner Spray",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 18.99,
+    "rating": 4.6,
+    "reviewCount": 142,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_005.jpg"
+    ],
+    "description": "Professional-grade motor cleaner spray designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Volume": "5 oz",
+      "Type": "Aerosol",
+      "Safe for": "Brushed/brushless",
+      "Flammable": "No"
+    },
+    "stock": 43,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-006",
+    "sku": "RCF-MAI-006",
+    "name": "Microfiber Cleaning Cloths (5pk)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 12.99,
+    "rating": 4.7,
+    "reviewCount": 287,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_006.jpg"
+    ],
+    "description": "Professional-grade microfiber cleaning cloths (5pk) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Material": "Microfiber 300gsm",
+      "Size": "12\" x 12\"",
+      "Pieces": "5",
+      "Machine Wash": "Yes"
+    },
+    "stock": 50,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-007",
+    "sku": "RCF-MAI-007",
+    "name": "Compressed Air Duster Can",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 14.99,
+    "rating": 4.4,
+    "reviewCount": 76,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_007.jpg"
+    ],
+    "description": "Professional-grade compressed air duster can designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Volume": "10 oz",
+      "Type": "Canned air",
+      "Extension Tube": "Included",
+      "Ozone Safe": "Yes"
+    },
+    "stock": 57,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-008",
+    "sku": "RCF-MAI-008",
+    "name": "Detail Brush Pen Set",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 16.99,
+    "rating": 4.6,
+    "reviewCount": 112,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_008.webp"
+    ],
+    "description": "Professional-grade detail brush pen set designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Pieces": "3",
+      "Bristle": "Goat hair/synthetic",
+      "Use": "Fine detail cleaning",
+      "Handle": "Aluminum"
+    },
+    "stock": 64,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-009",
+    "sku": "RCF-MAI-009",
+    "name": "Wheel & Axle Cleaning Brush",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 17.99,
+    "rating": 4.5,
+    "reviewCount": 89,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_009.jpg"
+    ],
+    "description": "Professional-grade wheel & axle cleaning brush designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Shape": "Conical",
+      "Bristle": "Stiff nylon",
+      "Diameter": "25mm",
+      "Handle": "Plastic"
+    },
+    "stock": 71,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-010",
+    "sku": "RCF-MAI-010",
+    "name": "Electronics Contact Cleaner",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Cleaning",
+    "subcategorySlug": "cleaning",
+    "price": 21.99,
+    "rating": 4.7,
+    "reviewCount": 134,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_010.webp"
+    ],
+    "description": "Professional-grade electronics contact cleaner designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Volume": "5 oz",
+      "Type": "Spray",
+      "Fast Drying": "Yes",
+      "Safe for": "PCBs, connectors"
+    },
+    "stock": 78,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-011",
+    "sku": "RCF-MAI-011",
+    "name": "Precision Hex Driver Set (1.5-5mm)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 49.99,
+    "oldPrice": 64.99,
+    "rating": 4.9,
+    "reviewCount": 521,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_011.jpg"
+    ],
+    "description": "Professional-grade precision hex driver set (1.5-5mm) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Sizes": "1.5, 2.0, 2.5, 3.0, 4.0, 5.0mm",
+      "Material": "S2 steel",
+      "Handle": "Anodized aluminum",
+      "Includes": "Storage pouch"
+    },
+    "stock": 85,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-012",
+    "sku": "RCF-MAI-012",
+    "name": "Professional Screwdriver Kit (12pc)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 39.99,
+    "rating": 4.7,
+    "reviewCount": 298,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_012.webp"
+    ],
+    "description": "Professional-grade professional screwdriver kit (12pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Pieces": "12",
+      "Types": "Phillips, flat, hex, Torx",
+      "Material": "Chrome vanadium",
+      "Case": "Plastic organizer"
+    },
+    "stock": 92,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-013",
+    "sku": "RCF-MAI-013",
+    "name": "RC Precision Tool Kit (18pc)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 79.99,
+    "oldPrice": 99.99,
+    "rating": 4.8,
+    "reviewCount": 187,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_013.jpg"
+    ],
+    "description": "Professional-grade rc precision tool kit (18pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Pieces": "18",
+      "Includes": "Hex, sockets, pliers, scissors",
+      "Material": "S2 steel",
+      "Case": "Aluminum"
+    },
+    "stock": 99,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-014",
+    "sku": "RCF-MAI-014",
+    "name": "Anti-Static Tweezers Set (4pc)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 22.99,
+    "rating": 4.6,
+    "reviewCount": 164,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_014.webp"
+    ],
+    "description": "Professional-grade anti-static tweezers set (4pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Pieces": "4",
+      "Tips": "Pointed, curved, flat, blunt",
+      "Material": "Stainless steel",
+      "Anti-static": "Yes"
+    },
+    "stock": 6,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-015",
+    "sku": "RCF-MAI-015",
+    "name": "Needle File Set (10pc)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 18.99,
+    "rating": 4.5,
+    "reviewCount": 92,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_015_source.webp"
+    ],
+    "description": "Professional-grade needle file set (10pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Pieces": "10",
+      "Shapes": "Flat, round, half-round, triangular",
+      "Material": "Carbon steel",
+      "Length": "140mm"
+    },
+    "stock": 13,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-016",
+    "sku": "RCF-MAI-016",
+    "name": "Magnetic Parts Tray",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 16.99,
+    "rating": 4.7,
+    "reviewCount": 203,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_016.jpg"
+    ],
+    "description": "Professional-grade magnetic parts tray designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Diameter": "120mm",
+      "Magnetic": "Yes",
+      "Material": "Stainless steel",
+      "Color": "Red"
+    },
+    "stock": 20,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-017",
+    "sku": "RCF-MAI-017",
+    "name": "RC Pliers Set (3pc)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 34.99,
+    "rating": 4.6,
+    "reviewCount": 145,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_017.jpg"
+    ],
+    "description": "Professional-grade rc pliers set (3pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Pieces": "3",
+      "Types": "Needle-nose, diagonal, snap ring",
+      "Material": "Chrome vanadium",
+      "Grip": "Anti-slip"
+    },
+    "stock": 27,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-018",
+    "sku": "RCF-MAI-018",
+    "name": "Ball Link Pliers",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 27.99,
+    "rating": 4.5,
+    "reviewCount": 78,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_018.jpg"
+    ],
+    "description": "Professional-grade ball link pliers designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Type": "Ball link removal",
+      "Material": "Steel",
+      "Grip": "Rubber",
+      "Length": "150mm"
+    },
+    "stock": 34,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-019",
+    "sku": "RCF-MAI-019",
+    "name": "Hex Ball Driver (4mm)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 19.99,
+    "rating": 4.4,
+    "reviewCount": 56,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_019.webp"
+    ],
+    "description": "Professional-grade hex ball driver (4mm) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Size": "4mm",
+      "Type": "Ball-end hex",
+      "Material": "S2 steel",
+      "Handle": "Knurled aluminum"
+    },
+    "stock": 41,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-020",
+    "sku": "RCF-MAI-020",
+    "name": "Socket Driver Set (7pc)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 44.99,
+    "rating": 4.7,
+    "reviewCount": 112,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_020.webp"
+    ],
+    "description": "Professional-grade socket driver set (7pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Sizes": "5.5-10mm",
+      "Pieces": "7",
+      "Material": "Chrome vanadium",
+      "Driver": "Magnetic"
+    },
+    "stock": 48,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-021",
+    "sku": "RCF-MAI-021",
+    "name": "RC Anti-Slip Repair Mat (Large)",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 49.99,
+    "oldPrice": 69.99,
+    "rating": 4.9,
+    "reviewCount": 412,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_021.jpg"
+    ],
+    "description": "Professional-grade rc anti-slip repair mat (large) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Size": "24\" x 16\"",
+      "Material": "Silicone",
+      "Features": "Anti-slip, oil-proof, heat-resistant",
+      "Parts tray": "Built-in"
+    },
+    "stock": 55,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-022",
+    "sku": "RCF-MAI-022",
+    "name": "RC Work Mat with Grid",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 59.99,
+    "rating": 4.8,
+    "reviewCount": 234,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_022.webp"
+    ],
+    "description": "Professional-grade rc work mat with grid designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Size": "28\" x 18\"",
+      "Material": "Silicone",
+      "Features": "Grid lines, parts compartments",
+      "Rollable": "Yes"
+    },
+    "stock": 62,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-023",
+    "sku": "RCF-MAI-023",
+    "name": "Compact Repair Mat",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 29.99,
+    "rating": 4.6,
+    "reviewCount": 156,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_023.jpg"
+    ],
+    "description": "Professional-grade compact repair mat designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Size": "16\" x 10\"",
+      "Material": "Silicone",
+      "Features": "Anti-slip",
+      "Portable": "Yes"
+    },
+    "stock": 69,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-024",
+    "sku": "RCF-MAI-024",
+    "name": "Magnetic Work Mat",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 69.99,
+    "rating": 4.8,
+    "reviewCount": 178,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_024.jpg"
+    ],
+    "description": "Professional-grade magnetic work mat designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Size": "24\" x 16\"",
+      "Material": "Silicone + magnetic zones",
+      "Features": "Magnetic screw zones",
+      "Parts tray": "4 sections"
+    },
+    "stock": 76,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-025",
+    "sku": "RCF-MAI-025",
+    "name": "RC Ultimate Maintenance Kit",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 129.99,
+    "oldPrice": 169.99,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_025.jpg"
+    ],
+    "description": "Professional-grade rc ultimate maintenance kit designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Includes": "Hex tools, brush, mat, storage box",
+      "Pieces": "24",
+      "Case": "Aluminum",
+      "Skill Level": "All"
+    },
+    "stock": 83,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-026",
+    "sku": "RCF-MAI-026",
+    "name": "Silicone Parts Tray Mat",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 22.99,
+    "rating": 4.5,
+    "reviewCount": 98,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_026.jpg"
+    ],
+    "description": "Professional-grade silicone parts tray mat designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Size": "12\" x 8\"",
+      "Material": "Silicone",
+      "Compartments": "6",
+      "Heat resistant": "Up to 250°C"
+    },
+    "stock": 90,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-027",
+    "sku": "RCF-MAI-027",
+    "name": "Extra Large RC Workbench Mat",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 89.99,
+    "rating": 4.7,
+    "reviewCount": 67,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_027.jpg"
+    ],
+    "description": "Professional-grade extra large rc workbench mat designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Size": "36\" x 24\"",
+      "Material": "Silicone",
+      "Features": "Grid, parts zones, tool slots",
+      "Thickness": "5mm"
+    },
+    "stock": 97,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-028",
+    "sku": "RCF-MAI-028",
+    "name": "Travel Repair Mat Roll",
+    "category": "Maintenance",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 35.99,
+    "rating": 4.6,
+    "reviewCount": 134,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_028.jpg"
+    ],
+    "description": "Professional-grade travel repair mat roll designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Size": "20\" x 12\"",
+      "Material": "TPU",
+      "Features": "Rollable, portable",
+      "Weight": "280g"
+    },
+    "stock": 5,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-029",
+    "sku": "RCF-STO-029",
+    "name": "RC Car Carrying Case (Large)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 89.99,
+    "oldPrice": 119.99,
+    "rating": 4.8,
+    "reviewCount": 312,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_029.jpg"
+    ],
+    "description": "Professional-grade rc car carrying case (large) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Fits": "1/10 scale",
+      "Material": "Hard shell EVA",
+      "Interior": "Foam padding",
+      "Dimensions": "22\" x 14\" x 10\""
+    },
+    "stock": 11,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-030",
+    "sku": "RCF-STO-030",
+    "name": "RC Car Carrying Case (Medium)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 69.99,
+    "rating": 4.7,
+    "reviewCount": 198,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_030.jpg"
+    ],
+    "description": "Professional-grade rc car carrying case (medium) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Fits": "1/16 scale",
+      "Material": "Hard shell EVA",
+      "Interior": "Foam padding",
+      "Dimensions": "18\" x 12\" x 8\""
+    },
+    "stock": 18,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-031",
+    "sku": "RCF-STO-031",
+    "name": "RC Dust Cover Set (3pc)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 24.99,
+    "rating": 4.5,
+    "reviewCount": 145,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_031.webp"
+    ],
+    "description": "Professional-grade rc dust cover set (3pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Pieces": "3",
+      "Material": "Nylon",
+      "Features": "Breathable, water-resistant",
+      "Sizes": "S, M, L"
+    },
+    "stock": 25,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-032",
+    "sku": "RCF-STO-032",
+    "name": "RC Display Stand (1/10)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 34.99,
+    "rating": 4.6,
+    "reviewCount": 112,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_032.jpg"
+    ],
+    "description": "Professional-grade rc display stand (1/10) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Scale": "1/10",
+      "Material": "Acrylic + aluminum",
+      "Adjustable": "Yes",
+      "Non-slip": "Yes"
+    },
+    "stock": 32,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-033",
+    "sku": "RCF-STO-033",
+    "name": "RC Display Stand (1/8)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 44.99,
+    "rating": 4.7,
+    "reviewCount": 87,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_033.webp"
+    ],
+    "description": "Professional-grade rc display stand (1/8) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Scale": "1/8",
+      "Material": "Aluminum",
+      "Adjustable": "Yes",
+      "Foldable": "Yes"
+    },
+    "stock": 39,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-034",
+    "sku": "RCF-STO-034",
+    "name": "RC Vehicle Storage Bag",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 54.99,
+    "oldPrice": 69.99,
+    "rating": 4.6,
+    "reviewCount": 167,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_034.jpg"
+    ],
+    "description": "Professional-grade rc vehicle storage bag designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Fits": "1/10 scale",
+      "Material": "600D Oxford",
+      "Features": "Padded, waterproof",
+      "Straps": "Backpack convertible"
+    },
+    "stock": 46,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-035",
+    "sku": "RCF-STO-035",
+    "name": "Clear Display Case",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 99.99,
+    "rating": 4.8,
+    "reviewCount": 56,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_035.jpg"
+    ],
+    "description": "Professional-grade clear display case designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Material": "Acrylic",
+      "Features": "UV protection, dust-proof",
+      "Dimensions": "20\" x 14\" x 12\"",
+      "Base": "Black acrylic"
+    },
+    "stock": 53,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-036",
+    "sku": "RCF-STO-036",
+    "name": "RC Car Wall Mount Display",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 39.99,
+    "rating": 4.4,
+    "reviewCount": 73,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_036.jpg"
+    ],
+    "description": "Professional-grade rc car wall mount display designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Material": "Steel + foam",
+      "Weight capacity": "5 lbs",
+      "Mount": "Wall screws included",
+      "Adjustable": "Width"
+    },
+    "stock": 60,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-037",
+    "sku": "RCF-STO-037",
+    "name": "Screw Organizer Box (24-compartment)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Parts Storage",
+    "subcategorySlug": "parts-storage",
+    "price": 29.99,
+    "rating": 4.8,
+    "reviewCount": 423,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_037.webp"
+    ],
+    "description": "Professional-grade screw organizer box (24-compartment) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Compartments": "24",
+      "Material": "PP plastic",
+      "Features": "Adjustable dividers, clear lid",
+      "Dimensions": "8\" x 6\" x 2\""
+    },
+    "stock": 67,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-038",
+    "sku": "RCF-STO-038",
+    "name": "Parts Storage Box (15-compartment)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Parts Storage",
+    "subcategorySlug": "parts-storage",
+    "price": 22.99,
+    "rating": 4.6,
+    "reviewCount": 234,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_038.webp"
+    ],
+    "description": "Professional-grade parts storage box (15-compartment) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Compartments": "15",
+      "Material": "PP plastic",
+      "Features": "Removable dividers",
+      "Dimensions": "7\" x 5\" x 1.5\""
+    },
+    "stock": 74,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-039",
+    "sku": "RCF-STO-039",
+    "name": "Stackable Parts Case System",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Parts Storage",
+    "subcategorySlug": "parts-storage",
+    "price": 49.99,
+    "oldPrice": 64.99,
+    "rating": 4.7,
+    "reviewCount": 156,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_039.png"
+    ],
+    "description": "Professional-grade stackable parts case system designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Pieces": "3 boxes",
+      "Compartments": "36 total",
+      "Features": "Stackable, locking clips",
+      "Material": "Transparent PP"
+    },
+    "stock": 81,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-040",
+    "sku": "RCF-STO-040",
+    "name": "Small Parts Drawer Cabinet",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Parts Storage",
+    "subcategorySlug": "parts-storage",
+    "price": 79.99,
+    "rating": 4.7,
+    "reviewCount": 89,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_040.webp"
+    ],
+    "description": "Professional-grade small parts drawer cabinet designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Drawers": "16",
+      "Material": "Steel frame + plastic drawers",
+      "Wall mount": "Yes",
+      "Dimensions": "16\" x 12\" x 4\""
+    },
+    "stock": 88,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-041",
+    "sku": "RCF-STO-041",
+    "name": "Portable Parts Organizer Bag",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Parts Storage",
+    "subcategorySlug": "parts-storage",
+    "price": 34.99,
+    "rating": 4.5,
+    "reviewCount": 178,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_041.jpg"
+    ],
+    "description": "Professional-grade portable parts organizer bag designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Compartments": "12",
+      "Material": "600D Oxford",
+      "Features": "Roll-up, portable",
+      "Size": "14\" x 10\""
+    },
+    "stock": 95,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-042",
+    "sku": "RCF-STO-042",
+    "name": "Magnetic Screw Plate",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Parts Storage",
+    "subcategorySlug": "parts-storage",
+    "price": 19.99,
+    "rating": 4.6,
+    "reviewCount": 267,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_042.webp"
+    ],
+    "description": "Professional-grade magnetic screw plate designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Diameter": "120mm",
+      "Material": "Stainless steel",
+      "Magnetic": "Yes",
+      "Portable": "Yes"
+    },
+    "stock": 5,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-043",
+    "sku": "RCF-STO-043",
+    "name": "Compartment Case (36-grid)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Parts Storage",
+    "subcategorySlug": "parts-storage",
+    "price": 36.99,
+    "rating": 4.7,
+    "reviewCount": 145,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_043.webp"
+    ],
+    "description": "Professional-grade compartment case (36-grid) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Compartments": "36",
+      "Material": "PP plastic",
+      "Features": "Waterproof seal, clear lid",
+      "Dimensions": "10\" x 7\" x 2\""
+    },
+    "stock": 9,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-044",
+    "sku": "RCF-STO-044",
+    "name": "Label Maker for Parts Storage",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Parts Storage",
+    "subcategorySlug": "parts-storage",
+    "price": 44.99,
+    "rating": 4.4,
+    "reviewCount": 98,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_044.png"
+    ],
+    "description": "Professional-grade label maker for parts storage designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Type": "Thermal label printer",
+      "Connectivity": "Bluetooth",
+      "App": "iOS/Android",
+      "Includes": "Label roll"
+    },
+    "stock": 16,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-045",
+    "sku": "RCF-STO-045",
+    "name": "LiPo Battery Storage Bag (Large)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Battery Organization",
+    "subcategorySlug": "battery-organization",
+    "price": 29.99,
+    "rating": 4.9,
+    "reviewCount": 534,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_045.jpg"
+    ],
+    "description": "Professional-grade lipo battery storage bag (large) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Capacity": "6 batteries",
+      "Material": "Fireproof fiberglass",
+      "Fire rating": "1000°F resistant",
+      "Dimensions": "10\" x 7\" x 3\""
+    },
+    "stock": 23,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-046",
+    "sku": "RCF-STO-046",
+    "name": "Battery Storage Bag (Medium)",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Battery Organization",
+    "subcategorySlug": "battery-organization",
+    "price": 22.99,
+    "rating": 4.7,
+    "reviewCount": 312,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_046.jpg"
+    ],
+    "description": "Professional-grade battery storage bag (medium) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Capacity": "4 batteries",
+      "Material": "Fireproof fiberglass",
+      "Fire rating": "1000°F resistant",
+      "Dimensions": "8\" x 5\" x 2\""
+    },
+    "stock": 30,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-047",
+    "sku": "RCF-STO-047",
+    "name": "Battery Organizer Rack",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Battery Organization",
+    "subcategorySlug": "battery-organization",
+    "price": 39.99,
+    "oldPrice": 49.99,
+    "rating": 4.6,
+    "reviewCount": 178,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_047.jpg"
+    ],
+    "description": "Professional-grade battery organizer rack designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Capacity": "8 batteries",
+      "Material": "Aluminum + silicone",
+      "Features": "Ventilated, non-slip",
+      "Mount": "Wall or bench"
+    },
+    "stock": 37,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-048",
+    "sku": "RCF-STO-048",
+    "name": "Charging Station Organizer",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Battery Organization",
+    "subcategorySlug": "battery-organization",
+    "price": 49.99,
+    "rating": 4.7,
+    "reviewCount": 134,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_048.jpg"
+    ],
+    "description": "Professional-grade charging station organizer designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Slots": "4",
+      "Material": "Fireproof + steel",
+      "Features": "Cable management, timer slots",
+      "Dimensions": "14\" x 8\" x 4\""
+    },
+    "stock": 44,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-049",
+    "sku": "RCF-STO-049",
+    "name": "Battery Voltage Checker & Monitor",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Battery Organization",
+    "subcategorySlug": "battery-organization",
+    "price": 19.99,
+    "rating": 4.5,
+    "reviewCount": 256,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_049.webp"
+    ],
+    "description": "Professional-grade battery voltage checker & monitor designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Type": "Cell voltage checker",
+      "Display": "LCD",
+      "Cells": "1-8S LiPo",
+      "Alarm": "Low voltage"
+    },
+    "stock": 51,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-050",
+    "sku": "RCF-STO-050",
+    "name": "Fireproof Battery Box",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Battery Organization",
+    "subcategorySlug": "battery-organization",
+    "price": 59.99,
+    "rating": 4.8,
+    "reviewCount": 87,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_050.jpg"
+    ],
+    "description": "Professional-grade fireproof battery box designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Capacity": "8 batteries",
+      "Material": "Steel + fireproof lining",
+      "Fire rating": "1500°F",
+      "Lock": "Yes"
+    },
+    "stock": 58,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-051",
+    "sku": "RCF-STO-051",
+    "name": "Battery Label & Log Set",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Battery Organization",
+    "subcategorySlug": "battery-organization",
+    "price": 14.99,
+    "rating": 4.3,
+    "reviewCount": 67,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_051.jpg"
+    ],
+    "description": "Professional-grade battery label & log set designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Labels": "50",
+      "Log book": "Yes",
+      "Material": "Vinyl",
+      "Size": "1\" x 2\""
+    },
+    "stock": 65,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-052",
+    "sku": "RCF-STO-052",
+    "name": "Multi-Battery Transport Case",
+    "category": "Storage",
+    "categorySlug": "storage",
+    "subcategory": "Battery Organization",
+    "subcategorySlug": "battery-organization",
+    "price": 89.99,
+    "rating": 4.7,
+    "reviewCount": 45,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_052.jpg"
+    ],
+    "description": "Professional-grade multi-battery transport case designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Capacity": "10 batteries",
+      "Material": "Hard shell + fireproof interior",
+      "Features": "Waterproof, foam insert",
+      "Dimensions": "16\" x 12\" x 6\""
+    },
+    "stock": 72,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-053",
+    "sku": "RCF-RAC-053",
+    "name": "Race Cone Set (10pc)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Track Gear",
+    "subcategorySlug": "track-gear",
+    "price": 24.99,
+    "rating": 4.7,
+    "reviewCount": 312,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_053.webp"
+    ],
+    "description": "Professional-grade race cone set (10pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Pieces": "10",
+      "Height": "7\"",
+      "Material": "PVC",
+      "Color": "Orange"
+    },
+    "stock": 79,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-054",
+    "sku": "RCF-RAC-054",
+    "name": "Track Marker Flags (20pc)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Track Gear",
+    "subcategorySlug": "track-gear",
+    "price": 29.99,
+    "rating": 4.6,
+    "reviewCount": 156,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_054.webp"
+    ],
+    "description": "Professional-grade track marker flags (20pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Pieces": "20",
+      "Height": "12\"",
+      "Material": "Nylon + fiberglass pole",
+      "Color": "Assorted"
+    },
+    "stock": 86,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-055",
+    "sku": "RCF-RAC-055",
+    "name": "RC Timing Gate System",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Track Gear",
+    "subcategorySlug": "track-gear",
+    "price": 99.99,
+    "oldPrice": 129.99,
+    "rating": 4.5,
+    "reviewCount": 45,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_055.jpg"
+    ],
+    "description": "Professional-grade rc timing gate system designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Type": "Infrared timing",
+      "Display": "LCD",
+      "Power": "AA batteries",
+      "Accuracy": "0.001s"
+    },
+    "stock": 93,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-056",
+    "sku": "RCF-RAC-056",
+    "name": "Reflective Track Markers (30pc)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Track Gear",
+    "subcategorySlug": "track-gear",
+    "price": 34.99,
+    "rating": 4.6,
+    "reviewCount": 89,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_056.jpg"
+    ],
+    "description": "Professional-grade reflective track markers (30pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Pieces": "30",
+      "Material": "Reflective PVC",
+      "Mount": "Ground stake",
+      "Visibility": "Night use"
+    },
+    "stock": 5,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-057",
+    "sku": "RCF-RAC-057",
+    "name": "Adjustable Jump Ramp",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Track Gear",
+    "subcategorySlug": "track-gear",
+    "price": 49.99,
+    "rating": 4.7,
+    "reviewCount": 123,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_057.webp"
+    ],
+    "description": "Professional-grade adjustable jump ramp designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Material": "HDPE plastic",
+      "Adjustable": "Height/angle",
+      "Dimensions": "24\" x 16\"",
+      "Weight": "2 lbs"
+    },
+    "stock": 7,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-058",
+    "sku": "RCF-RAC-058",
+    "name": "Track Boundary Tape (300ft)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Track Gear",
+    "subcategorySlug": "track-gear",
+    "price": 19.99,
+    "rating": 4.4,
+    "reviewCount": 78,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_058.jpg"
+    ],
+    "description": "Professional-grade track boundary tape (300ft) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Length": "300 ft",
+      "Width": "2\"",
+      "Color": "Orange/white",
+      "Material": "PVC"
+    },
+    "stock": 14,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-059",
+    "sku": "RCF-RAC-059",
+    "name": "RC Race Track Kit",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Track Gear",
+    "subcategorySlug": "track-gear",
+    "price": 79.99,
+    "rating": 4.6,
+    "reviewCount": 56,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_059.jpg"
+    ],
+    "description": "Professional-grade rc race track kit designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Includes": "Cones, flags, tape, markers",
+      "Pieces": "50+",
+      "Storage": "Carry bag",
+      "Skill": "All levels"
+    },
+    "stock": 21,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-060",
+    "sku": "RCF-RAC-060",
+    "name": "Corner Apex Markers (8pc)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Track Gear",
+    "subcategorySlug": "track-gear",
+    "price": 27.99,
+    "rating": 4.5,
+    "reviewCount": 34,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_060.jpg"
+    ],
+    "description": "Professional-grade corner apex markers (8pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Pieces": "8",
+      "Material": "Rubber base + nylon",
+      "Height": "6\"",
+      "Color": "Red/white"
+    },
+    "stock": 28,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-061",
+    "sku": "RCF-RAC-061",
+    "name": "Pit Table Organizer",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 69.99,
+    "oldPrice": 89.99,
+    "rating": 4.8,
+    "reviewCount": 234,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_rcf_061.jpg"
+    ],
+    "description": "Professional-grade pit table organizer designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Size": "24\" x 12\"",
+      "Material": "Aluminum + MDF",
+      "Features": "Tool slots, parts tray, magnetic",
+      "Foldable": "Yes"
+    },
+    "stock": 35,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-062",
+    "sku": "RCF-RAC-062",
+    "name": "Magnetic Tool Holder Strip",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 19.99,
+    "rating": 4.6,
+    "reviewCount": 178,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_062.webp"
+    ],
+    "description": "Professional-grade magnetic tool holder strip designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Length": "10\"",
+      "Material": "Neodymium magnet",
+      "Mount": "Screw or adhesive",
+      "Weight capacity": "3 lbs"
+    },
+    "stock": 42,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-063",
+    "sku": "RCF-RAC-063",
+    "name": "Parts Tray Set (3pc)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 24.99,
+    "rating": 4.5,
+    "reviewCount": 145,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_063.jpg"
+    ],
+    "description": "Professional-grade parts tray set (3pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Pieces": "3",
+      "Material": "Aluminum",
+      "Features": "Magnetic base",
+      "Sizes": "Small, medium, large"
+    },
+    "stock": 49,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-064",
+    "sku": "RCF-RAC-064",
+    "name": "Field Tool Bag (Roll-up)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 44.99,
+    "rating": 4.7,
+    "reviewCount": 198,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_064.webp"
+    ],
+    "description": "Professional-grade field tool bag (roll-up) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Material": "600D Oxford",
+      "Pockets": "12",
+      "Features": "Roll-up, portable",
+      "Size": "16\" x 10\""
+    },
+    "stock": 56,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-065",
+    "sku": "RCF-RAC-065",
+    "name": "Pit Caddy Organizer",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 54.99,
+    "rating": 4.6,
+    "reviewCount": 87,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_065.webp"
+    ],
+    "description": "Professional-grade pit caddy organizer designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Compartments": "8",
+      "Material": "600D + PVC",
+      "Features": "Stand-up design",
+      "Size": "12\" x 8\" x 6\""
+    },
+    "stock": 63,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-066",
+    "sku": "RCF-RAC-066",
+    "name": "RC Backpack (Tool Carrier)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 89.99,
+    "oldPrice": 109.99,
+    "rating": 4.8,
+    "reviewCount": 156,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_066.jpg"
+    ],
+    "description": "Professional-grade rc backpack (tool carrier) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Material": "1000D nylon",
+      "Compartments": "15+",
+      "Features": "Waterproof, padded",
+      "Size": "18\" x 12\" x 8\""
+    },
+    "stock": 70,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-067",
+    "sku": "RCF-RAC-067",
+    "name": "Folding Pit Work Stand",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 39.99,
+    "rating": 4.5,
+    "reviewCount": 112,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_067.png"
+    ],
+    "description": "Professional-grade folding pit work stand designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Material": "Aluminum",
+      "Dimensions": "18\" x 10\"",
+      "Features": "Foldable, adjustable height",
+      "Weight": "1.5 lbs"
+    },
+    "stock": 77,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-068",
+    "sku": "RCF-RAC-068",
+    "name": "Pit Towel Set (3pc)",
+    "category": "Racing",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 16.99,
+    "rating": 4.4,
+    "reviewCount": 67,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_068.webp"
+    ],
+    "description": "Professional-grade pit towel set (3pc) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Pieces": "3",
+      "Material": "Microfiber 400gsm",
+      "Size": "16\" x 16\"",
+      "Color": "Black/red/grey"
+    },
+    "stock": 84,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-069",
+    "sku": "RCF-CAR-069",
+    "name": "RC Body Stand / Holder",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Display",
+    "subcategorySlug": "display",
+    "price": 24.99,
+    "rating": 4.6,
+    "reviewCount": 189,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_069.png"
+    ],
+    "description": "Professional-grade rc body stand / holder designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Material": "Aluminum",
+      "Adjustable": "Yes",
+      "Scale": "1/10-1/8",
+      "Foldable": "Yes"
+    },
+    "stock": 91,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-070",
+    "sku": "RCF-CAR-070",
+    "name": "RC Tire Rack (Wall Mount)",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Organization",
+    "subcategorySlug": "organization",
+    "price": 34.99,
+    "rating": 4.7,
+    "reviewCount": 123,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_070.png"
+    ],
+    "description": "Professional-grade rc tire rack (wall mount) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Capacity": "8 sets",
+      "Material": "Steel",
+      "Mount": "Wall",
+      "Adjustable": "Width"
+    },
+    "stock": 98,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-071",
+    "sku": "RCF-CAR-071",
+    "name": "RC Car Holder Stand",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Display",
+    "subcategorySlug": "display",
+    "price": 29.99,
+    "rating": 4.5,
+    "reviewCount": 156,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_071.jpg"
+    ],
+    "description": "Professional-grade rc car holder stand designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Material": "Acrylic",
+      "Scale": "1/10",
+      "Features": "360° rotation",
+      "Non-slip": "Yes"
+    },
+    "stock": 5,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-072",
+    "sku": "RCF-CAR-072",
+    "name": "Body Clip Organizer",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Organization",
+    "subcategorySlug": "organization",
+    "price": 12.99,
+    "rating": 4.3,
+    "reviewCount": 234,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_072.jpg"
+    ],
+    "description": "Professional-grade body clip organizer designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Capacity": "50 clips",
+      "Material": "Plastic",
+      "Features": "Clear lid, magnetic base",
+      "Size": "4\" x 3\""
+    },
+    "stock": 12,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-073",
+    "sku": "RCF-CAR-073",
+    "name": "RC Car Dust Cover",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Protection",
+    "subcategorySlug": "protection",
+    "price": 19.99,
+    "rating": 4.4,
+    "reviewCount": 98,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_073.jpg"
+    ],
+    "description": "Professional-grade rc car dust cover designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Material": "Nylon",
+      "Features": "Breathable, water-resistant",
+      "Size": "Adjustable",
+      "Color": "Black"
+    },
+    "stock": 19,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-074",
+    "sku": "RCF-CAR-074",
+    "name": "Shock Rebuild Tool",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Tools",
+    "subcategorySlug": "tools",
+    "price": 27.99,
+    "rating": 4.6,
+    "reviewCount": 78,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_074.jpg"
+    ],
+    "description": "Professional-grade shock rebuild tool designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Type": "Shock shaft holder",
+      "Material": "Aluminum",
+      "Compatibility": "1/10-1/8",
+      "Includes": "3 sizes"
+    },
+    "stock": 26,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-075",
+    "sku": "RCF-CAR-075",
+    "name": "Wheel Nut Wrench (17mm)",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Tools",
+    "subcategorySlug": "tools",
+    "price": 14.99,
+    "rating": 4.5,
+    "reviewCount": 156,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_075.jpg"
+    ],
+    "description": "Professional-grade wheel nut wrench (17mm) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Size": "17mm",
+      "Material": "Chrome vanadium",
+      "Type": "4-way",
+      "Grip": "Knurled"
+    },
+    "stock": 33,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-076",
+    "sku": "RCF-CAR-076",
+    "name": "RC Body Scissors (Curved)",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Tools",
+    "subcategorySlug": "tools",
+    "price": 18.99,
+    "rating": 4.7,
+    "reviewCount": 198,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_076.jpg"
+    ],
+    "description": "Professional-grade rc body scissors (curved) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Type": "Curved blade",
+      "Material": "Stainless steel",
+      "Use": "Lexan body trimming",
+      "Length": "6\""
+    },
+    "stock": 40,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-077",
+    "sku": "RCF-CAR-077",
+    "name": "Body Post Hole Reinforcer",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Protection",
+    "subcategorySlug": "protection",
+    "price": 16.99,
+    "rating": 4.3,
+    "reviewCount": 45,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_077.jpg"
+    ],
+    "description": "Professional-grade body post hole reinforcer designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Material": "Aluminum",
+      "Pieces": "4",
+      "Compatibility": "Universal",
+      "Color": "Black"
+    },
+    "stock": 47,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-078",
+    "sku": "RCF-CAR-078",
+    "name": "RC Window Mask Set",
+    "category": "RC Car Accessories",
+    "categorySlug": "car-accessories",
+    "subcategory": "Protection",
+    "subcategorySlug": "protection",
+    "price": 9.99,
+    "rating": 4.2,
+    "reviewCount": 67,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_078.jpg"
+    ],
+    "description": "Professional-grade rc window mask set designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Type": "Pre-cut masks",
+      "Pieces": "4 sheets",
+      "Compatibility": "Various bodies",
+      "Material": "Vinyl"
+    },
+    "stock": 54,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-079",
+    "sku": "RCF-PLA-079",
+    "name": "RC Plane Propeller Storage Rack",
+    "category": "RC Plane Accessories",
+    "categorySlug": "plane-accessories",
+    "subcategory": "Storage",
+    "subcategorySlug": "storage",
+    "price": 34.99,
+    "rating": 4.6,
+    "reviewCount": 89,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_079.jpg"
+    ],
+    "description": "Professional-grade rc plane propeller storage rack designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Capacity": "12 props",
+      "Material": "Aluminum",
+      "Mount": "Wall/bench",
+      "Adjustable": "Yes"
+    },
+    "stock": 61,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-080",
+    "sku": "RCF-PLA-080",
+    "name": "RC Plane Field Tool Kit",
+    "category": "RC Plane Accessories",
+    "categorySlug": "plane-accessories",
+    "subcategory": "Tools",
+    "subcategorySlug": "tools",
+    "price": 59.99,
+    "oldPrice": 74.99,
+    "rating": 4.7,
+    "reviewCount": 123,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_080.jpg"
+    ],
+    "description": "Professional-grade rc plane field tool kit designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Pieces": "15",
+      "Includes": "Hex, screwdrivers, pliers, cutters",
+      "Case": "Roll-up bag",
+      "Material": "S2 steel"
+    },
+    "stock": 68,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-081",
+    "sku": "RCF-PLA-081",
+    "name": "RC Plane Field Box",
+    "category": "RC Plane Accessories",
+    "categorySlug": "plane-accessories",
+    "subcategory": "Transport",
+    "subcategorySlug": "transport",
+    "price": 79.99,
+    "rating": 4.5,
+    "reviewCount": 56,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_081.jpg"
+    ],
+    "description": "Professional-grade rc plane field box designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Material": "Aluminum",
+      "Compartments": "10",
+      "Features": "Waterproof, foam insert",
+      "Dimensions": "18\" x 12\" x 8\""
+    },
+    "stock": 75,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-082",
+    "sku": "RCF-PLA-082",
+    "name": "RC Plane Display Stand",
+    "category": "RC Plane Accessories",
+    "categorySlug": "plane-accessories",
+    "subcategory": "Display",
+    "subcategorySlug": "display",
+    "price": 39.99,
+    "rating": 4.6,
+    "reviewCount": 34,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_082.jpg"
+    ],
+    "description": "Professional-grade rc plane display stand designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Material": "Aluminum + foam",
+      "Adjustable": "Wing span",
+      "Features": "Foldable",
+      "Weight": "1 lb"
+    },
+    "stock": 82,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-083",
+    "sku": "RCF-PLA-083",
+    "name": "Propeller Balancer",
+    "category": "RC Plane Accessories",
+    "categorySlug": "plane-accessories",
+    "subcategory": "Tools",
+    "subcategorySlug": "tools",
+    "price": 24.99,
+    "rating": 4.5,
+    "reviewCount": 112,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_083.jpg"
+    ],
+    "description": "Professional-grade propeller balancer designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Type": "Magnetic balancer",
+      "Material": "Aluminum",
+      "Shaft sizes": "3-8mm",
+      "Accuracy": "High"
+    },
+    "stock": 89,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-084",
+    "sku": "RCF-PLA-084",
+    "name": "RC Plane Wing Carrier Bag",
+    "category": "RC Plane Accessories",
+    "categorySlug": "plane-accessories",
+    "subcategory": "Transport",
+    "subcategorySlug": "transport",
+    "price": 69.99,
+    "rating": 4.4,
+    "reviewCount": 45,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_084.jpg"
+    ],
+    "description": "Professional-grade rc plane wing carrier bag designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Material": "600D Oxford",
+      "Features": "Padded, waterproof",
+      "Size": "48\" x 16\"",
+      "Straps": "Backpack"
+    },
+    "stock": 96,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-085",
+    "sku": "RCF-PLA-085",
+    "name": "RC Plane Cleaning Kit",
+    "category": "RC Plane Accessories",
+    "categorySlug": "plane-accessories",
+    "subcategory": "Maintenance",
+    "subcategorySlug": "maintenance",
+    "price": 29.99,
+    "rating": 4.3,
+    "reviewCount": 67,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_085.jpg"
+    ],
+    "description": "Professional-grade rc plane cleaning kit designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Includes": "Brush, blower, cloth, spray",
+      "Pieces": "5",
+      "Case": "Zippered",
+      "Safe for": "Foam, balsa, fiberglass"
+    },
+    "stock": 5,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-086",
+    "sku": "RCF-PLA-086",
+    "name": "RC Plane Building Board",
+    "category": "RC Plane Accessories",
+    "categorySlug": "plane-accessories",
+    "subcategory": "Tools",
+    "subcategorySlug": "tools",
+    "price": 49.99,
+    "rating": 4.7,
+    "reviewCount": 23,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_086.jpg"
+    ],
+    "description": "Professional-grade rc plane building board designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Size": "24\" x 18\"",
+      "Material": "Cork board",
+      "Features": "Grid lines, pin surface",
+      "Thickness": "12mm"
+    },
+    "stock": 10,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-087",
+    "sku": "RCF-BOA-087",
+    "name": "RC Boat Display Stand",
+    "category": "RC Boat Accessories",
+    "categorySlug": "boat-accessories",
+    "subcategory": "Display",
+    "subcategorySlug": "display",
+    "price": 34.99,
+    "rating": 4.6,
+    "reviewCount": 78,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_087.png"
+    ],
+    "description": "Professional-grade rc boat display stand designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Material": "Acrylic + aluminum",
+      "Adjustable": "Width",
+      "Features": "Water drain",
+      "Non-slip": "Yes"
+    },
+    "stock": 17,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-088",
+    "sku": "RCF-BOA-088",
+    "name": "RC Boat Transport Box",
+    "category": "RC Boat Accessories",
+    "categorySlug": "boat-accessories",
+    "subcategory": "Transport",
+    "subcategorySlug": "transport",
+    "price": 89.99,
+    "rating": 4.5,
+    "reviewCount": 45,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_088.jpg"
+    ],
+    "description": "Professional-grade rc boat transport box designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Material": "Hard shell EVA",
+      "Features": "Waterproof, foam insert",
+      "Dimensions": "30\" x 12\" x 8\"",
+      "Carry": "Handle + strap"
+    },
+    "stock": 24,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "rcf-089",
+    "sku": "RCF-BOA-089",
+    "name": "RC Boat Maintenance Tool Kit",
+    "category": "RC Boat Accessories",
+    "categorySlug": "boat-accessories",
+    "subcategory": "Tools",
+    "subcategorySlug": "tools",
+    "price": 54.99,
+    "oldPrice": 69.99,
+    "rating": 4.6,
+    "reviewCount": 89,
+    "badge": "Sale",
+    "images": [
+      "/assets/images/products/rcf_rcf_089.jpg"
+    ],
+    "description": "Professional-grade rc boat maintenance tool kit designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Pieces": "12",
+      "Includes": "Hex, screwdrivers, pliers, waterproof grease",
+      "Case": "Plastic",
+      "Material": "S2 steel"
+    },
+    "stock": 31,
+    "createdAt": "2026-05-15"
+  },
+  {
+    "id": "rcf-090",
+    "sku": "RCF-BOA-090",
+    "name": "RC Boat Dry Dock Stand",
+    "category": "RC Boat Accessories",
+    "categorySlug": "boat-accessories",
+    "subcategory": "Display",
+    "subcategorySlug": "display",
+    "price": 44.99,
+    "rating": 4.7,
+    "reviewCount": 56,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_rcf_090.webp"
+    ],
+    "description": "Professional-grade rc boat dry dock stand designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Material": "Aluminum",
+      "Features": "Adjustable, foldable",
+      "Weight capacity": "10 lbs",
+      "Non-slip": "Silicone pads"
+    },
+    "stock": 38,
+    "createdAt": "2026-06-15"
+  },
+  {
+    "id": "rcf-091",
+    "sku": "RCF-BOA-091",
+    "name": "RC Boat Cleaning Kit",
+    "category": "RC Boat Accessories",
+    "categorySlug": "boat-accessories",
+    "subcategory": "Maintenance",
+    "subcategorySlug": "maintenance",
+    "price": 27.99,
+    "rating": 4.4,
+    "reviewCount": 34,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_091.jpg"
+    ],
+    "description": "Professional-grade rc boat cleaning kit designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Silver"
+      ]
+    },
+    "specs": {
+      "Includes": "Brush, cloth, salt remover spray",
+      "Pieces": "4",
+      "Features": "Anti-corrosion",
+      "Safe for": "Hull materials"
+    },
+    "stock": 45,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "rcf-092",
+    "sku": "RCF-BOA-092",
+    "name": "Waterproof Grease (Marine Grade)",
+    "category": "RC Boat Accessories",
+    "categorySlug": "boat-accessories",
+    "subcategory": "Maintenance",
+    "subcategorySlug": "maintenance",
+    "price": 14.99,
+    "rating": 4.5,
+    "reviewCount": 67,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_092.jpg"
+    ],
+    "description": "Professional-grade waterproof grease (marine grade) designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": null,
+    "specs": {
+      "Volume": "4 oz",
+      "Type": "Marine grease",
+      "Waterproof": "Yes",
+      "Use": "Drivetrain, bearings"
+    },
+    "stock": 52,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "rcf-093",
+    "sku": "RCF-BOA-093",
+    "name": "RC Boat Prop Wrench",
+    "category": "RC Boat Accessories",
+    "categorySlug": "boat-accessories",
+    "subcategory": "Tools",
+    "subcategorySlug": "tools",
+    "price": 12.99,
+    "rating": 4.3,
+    "reviewCount": 45,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_093.jpg"
+    ],
+    "description": "Professional-grade rc boat prop wrench designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Color",
+      "options": [
+        "Black",
+        "Red",
+        "Blue"
+      ]
+    },
+    "specs": {
+      "Type": "Prop nut wrench",
+      "Material": "Stainless steel",
+      "Sizes": "Multiple",
+      "Grip": "Rubber"
+    },
+    "stock": 59,
+    "createdAt": "2026-03-15"
+  },
+  {
+    "id": "rcf-094",
+    "sku": "RCF-BOA-094",
+    "name": "RC Boat Parts Organizer",
+    "category": "RC Boat Accessories",
+    "categorySlug": "boat-accessories",
+    "subcategory": "Storage",
+    "subcategorySlug": "storage",
+    "price": 29.99,
+    "rating": 4.5,
+    "reviewCount": 23,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_rcf_094.webp"
+    ],
+    "description": "Professional-grade rc boat parts organizer designed for RC enthusiasts. Built to last with premium materials and precision engineering. Perfect for maintenance, storage, and racing applications.",
+    "variants": {
+      "label": "Size",
+      "options": [
+        "Standard",
+        "Large"
+      ]
+    },
+    "specs": {
+      "Compartments": "15",
+      "Material": "Waterproof plastic",
+      "Features": "Floats, waterproof seal",
+      "Dimensions": "8\" x 6\" x 2\""
+    },
+    "stock": 66,
+    "createdAt": "2026-04-15"
+  },
+  {
+    "id": "bundle-001",
+    "sku": "RCF-BND-001",
+    "name": "RC Ultimate Maintenance Kit",
+    "category": "Bundles",
+    "categorySlug": "maintenance",
+    "subcategory": "Work Mats",
+    "subcategorySlug": "work-mats",
+    "price": 129.99,
+    "oldPrice": 169.99,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "badge": "Best Seller",
+    "images": [
+      "/assets/images/products/rcf_bundle_001.jpg"
+    ],
+    "description": "The complete maintenance solution. Everything you need to service any RC vehicle. Includes hex drivers, brushes, anti-slip mat, and storage box in a rugged aluminum case.",
+    "variants": null,
+    "specs": {
+      "Includes": "Hex tools, brush, mat, storage box",
+      "Pieces": "24",
+      "Case": "Aluminum",
+      "Skill Level": "All"
+    },
+    "stock": 25,
+    "createdAt": "2026-01-15"
+  },
+  {
+    "id": "bundle-002",
+    "sku": "RCF-BND-002",
+    "name": "Pro Pit Setup Bundle",
+    "category": "Bundles",
+    "categorySlug": "racing",
+    "subcategory": "Pit Setup",
+    "subcategorySlug": "pit-setup",
+    "price": 149.99,
+    "oldPrice": 189.99,
+    "rating": 4.8,
+    "reviewCount": 45,
+    "badge": "New",
+    "images": [
+      "/assets/images/products/rcf_bundle_002.webp"
+    ],
+    "description": "Build your trackside workspace with this complete pit setup kit. Includes pit table organizer, magnetic tool holder, parts tray set, and field tool bag.",
+    "variants": null,
+    "specs": {
+      "Includes": "Pit table, tool holder, parts trays, tool bag",
+      "Pieces": "6",
+      "Material": "Aluminum + Oxford",
+      "Portable": "Yes"
+    },
+    "stock": 18,
+    "createdAt": "2026-02-15"
+  },
+  {
+    "id": "bundle-003",
+    "sku": "RCF-BND-003",
+    "name": "Complete Storage Solution",
+    "category": "Bundles",
+    "categorySlug": "storage",
+    "subcategory": "Vehicle Cases",
+    "subcategorySlug": "vehicle-cases",
+    "price": 99.99,
+    "oldPrice": 134.99,
+    "rating": 4.7,
+    "reviewCount": 67,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_bundle_003.jpg"
+    ],
+    "description": "Organize your entire RC collection with this storage bundle. Includes vehicle carrying case, screw organizer, battery storage bag, and dust cover set.",
+    "variants": null,
+    "specs": {
+      "Includes": "Carrying case, screw organizer, battery bag, dust covers",
+      "Pieces": "4",
+      "Material": "EVA + Oxford + Fiberglass",
+      "Waterproof": "Yes"
+    },
+    "stock": 22,
+    "createdAt": "2026-02-20"
+  },
+  {
+    "id": "bundle-004",
+    "sku": "RCF-BND-004",
+    "name": "Beginner Tool Starter Kit",
+    "category": "Bundles",
+    "categorySlug": "maintenance",
+    "subcategory": "Repair Tools",
+    "subcategorySlug": "repair-tools",
+    "price": 59.99,
+    "oldPrice": 79.99,
+    "rating": 4.6,
+    "reviewCount": 112,
+    "badge": "",
+    "images": [
+      "/assets/images/products/rcf_bundle_004.webp"
+    ],
+    "description": "Just getting into RC? This kit has the essentials to get you started. Includes basic hex driver set, cleaning brush, mini parts box, and tire cleaner spray.",
+    "variants": null,
+    "specs": {
+      "Includes": "Hex drivers, brush, parts box, tire cleaner",
+      "Pieces": "8",
+      "Case": "Plastic",
+      "Skill Level": "Beginner"
+    },
+    "stock": 35,
+    "createdAt": "2026-03-01"
+  }
+]

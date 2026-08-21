@@ -310,17 +310,16 @@ function getConfiguredPaymentMethods(configured = globalThis.RCForgeConfig?.paym
 
 function renderPaymentIcons() {
   const methods = getConfiguredPaymentMethods();
-  const isDemo = globalThis.RCForgeConfig?.demoMode === true;
 
   document.querySelectorAll('[data-payment-icons]').forEach(container => {
     container.replaceChildren();
-    container.hidden = methods.length === 0 && !isDemo;
+    container.hidden = methods.length === 0;
     if (container.hidden) return;
 
     if (methods.length > 0) {
       const list = document.createElement('ul');
       list.className = 'payment-list';
-      list.setAttribute('aria-label', 'Payment methods shown in this demo');
+      list.setAttribute('aria-label', 'Payment options');
 
       methods.forEach(method => {
         const item = document.createElement('li');
@@ -340,13 +339,6 @@ function renderPaymentIcons() {
 
       container.appendChild(list);
     }
-
-    if (isDemo) {
-      const note = document.createElement('p');
-      note.className = 'payment-demo-note';
-      note.textContent = 'Payment UI preview — no payment is processed.';
-      container.appendChild(note);
-    }
   });
 }
 
@@ -357,7 +349,7 @@ function showCookieConsent() {
   banner.style.cssText = 'position:fixed;bottom:0;left:0;right:0;background:var(--graphite);border-top:1px solid var(--steel);padding:20px;z-index:4000;display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:center;';
   banner.innerHTML = `
     <p style="font-size:0.85rem;color:var(--chrome);margin:0;max-width:600px;">
-      Optional analytics cookies load only if you choose Accept. Essential browser storage supports demo cart and account features. See our
+      Optional analytics cookies load only if you choose Accept. Essential browser storage supports cart and account features. See our
       <a href="/policies/cookie.html" style="color:var(--racing-red);text-decoration:underline;">Cookie Policy</a>.
     </p>
     <button class="btn btn-primary btn-sm" onclick="acceptCookies()">Accept</button>
@@ -454,24 +446,8 @@ function closeSearch() {
   if (input) input.value = '';
 }
 
-// ===== Demo Disclosure =====
-function showDemoBanner() {
-  if (!globalThis.RCForgeConfig?.demoMode) return;
-  if (document.querySelector('.demo-site-banner')) return;
-
-  const main = document.querySelector('main');
-  if (!main) return;
-
-  const banner = document.createElement('div');
-  banner.className = 'demo-site-banner';
-  banner.setAttribute('role', 'status');
-  banner.textContent = 'Demo storefront — no real orders, payments, form messages, privacy requests, warranties, or shipments are processed. Verified business contact details are provided for direct support.';
-  main.prepend(banner);
-}
-
 // ===== Init =====
 document.addEventListener('DOMContentLoaded', () => {
-  showDemoBanner();
   initNavbar();
   initScrollReveal();
   initCounters();

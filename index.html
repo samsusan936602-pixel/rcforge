@@ -325,7 +325,7 @@
         method: 'POST',
         body: { email: input.value }
       }).then(result => {
-        showToast(result.message || 'Demo only — no subscription was created.', result.success ? 'success' : 'error');
+        showToast(result.message || 'We’re unable to complete that request right now. Please contact support@orenvamercantile.com.', result.success ? 'success' : 'error');
       }).catch(error => {
         showToast('Unable to process the form: ' + error.message, 'error');
       });

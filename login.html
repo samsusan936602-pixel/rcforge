@@ -102,11 +102,11 @@
       const email = document.querySelector('[name="email"]').value;
       if (!email) { showToast('Enter your email first', 'error'); return; }
       Auth.requestPasswordReset(email).then(result => {
-        showToast(result.message || 'Demo only — no reset email was sent.', result.success ? 'success' : 'error');
+        showToast(result.message || 'We’re unable to complete that request right now. Please contact support@orenvamercantile.com.', result.success ? 'success' : 'error');
       });
     }
     function socialLogin(provider) {
-      showToast(provider + ' login is unavailable in this static demo.', 'error');
+      showToast(provider + ' login is currently unavailable.', 'error');
     }
   </script>
 </body>

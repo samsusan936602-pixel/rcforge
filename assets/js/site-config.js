@@ -1,10 +1,8 @@
 /**
  * RCForge Site Configuration
- * All values default to safe demo mode.
- * Override these before production launch.
+ * Public storefront configuration.
  */
 var RCForgeConfig = {
-  demoMode: true,           // Set to false for production
   brandName: 'RCForge',
   legalName: 'ORENVA MERCANTILE LLC',
   paymentMethods: [
@@ -15,7 +13,7 @@ var RCForgeConfig = {
     'paypal',
     'applepay',
     'googlepay'
-  ],                        // Demo UI only; production must match the connected payment backend
+  ],
   siteURL: 'https://orenvamercantile.com',
   shareImage: '/assets/images/products/rcf_rcf_001.jpg',
   analyticsId: '',          // Set to 'G-XXXXXXXXXX' for Google Analytics

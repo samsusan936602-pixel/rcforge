@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Demo Order Created | RCForge</title>
-  <meta name="description" content="Review the RCForge demo order saved in this browser.">
+  <title>Order Received | RCForge</title>
+  <meta name="description" content="Review your RCForge order details.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -47,20 +47,20 @@
     <div class="confirmation-icon anim-scale-in">
       <svg width="40" height="40" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
     </div>
-    <h1>Demo Order Created</h1>
-    <p>This test order is saved only in your browser. No payment was processed and nothing will be shipped.</p>
+    <h1>Order Received</h1>
+    <p>Your order details are available below.</p>
 
     <div class="order-info-card" id="orderInfo">
       <h3>Order Details</h3>
       <div class="order-info-row"><span class="label">Order Number</span><span class="value" id="orderId">—</span></div>
       <div class="order-info-row"><span class="label">Date</span><span class="value" id="orderDate">—</span></div>
       <div class="order-info-row"><span class="label">Total</span><span class="value" id="orderTotal">—</span></div>
-      <div class="order-info-row"><span class="label">Status</span><span class="value" id="orderStatus" style="color: var(--amber);">Demo</span></div>
+      <div class="order-info-row"><span class="label">Status</span><span class="value" id="orderStatus" style="color: var(--amber);">Pending</span></div>
       <div class="order-info-row"><span class="label">Shipping estimate</span><span class="value" id="orderShipping">—</span></div>
     </div>
 
     <div class="order-info-card">
-      <h3>About This Demo</h3>
+      <h3>Order Details</h3>
       <ul style="list-style: none; padding: 0;">
         <li style="padding: 8px 0; font-size: 0.9rem; color: var(--chrome); display: flex; gap: 10px;">
           <svg width="20" height="20" fill="none" stroke="var(--racing-red)" viewBox="0 0 24 24" style="flex-shrink:0"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
@@ -68,11 +68,11 @@
         </li>
         <li style="padding: 8px 0; font-size: 0.9rem; color: var(--chrome); display: flex; gap: 10px;">
           <svg width="20" height="20" fill="none" stroke="var(--racing-red)" viewBox="0 0 24 24" style="flex-shrink:0"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          Clearing browser storage removes this demo order.
+          Keep your order number for future reference.
         </li>
         <li style="padding: 8px 0; font-size: 0.9rem; color: var(--chrome); display: flex; gap: 10px;">
           <svg width="20" height="20" fill="none" stroke="var(--racing-red)" viewBox="0 0 24 24" style="flex-shrink:0"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          Production checkout requires a real backend and tokenized payment provider.
+          Questions about your order? Contact support@orenvamercantile.com.
         </li>
       </ul>
     </div>
@@ -129,7 +129,7 @@
       document.getElementById('orderId').textContent = existingOrder.id;
       document.getElementById('orderDate').textContent = new Date(existingOrder.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
       document.getElementById('orderTotal').textContent = '$' + Number(existingOrder.total || 0).toFixed(2);
-      document.getElementById('orderStatus').textContent = existingOrder.demo ? 'Demo' : String(existingOrder.status || 'Pending');
+      document.getElementById('orderStatus').textContent = String(existingOrder.status || 'Pending');
       document.getElementById('orderShipping').textContent = Number(existingOrder.shippingCost || 0) === 0
         ? 'FREE'
         : '$' + Number(existingOrder.shippingCost).toFixed(2);
