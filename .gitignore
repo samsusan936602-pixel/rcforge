@@ -1,0 +1,15 @@
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated logs
+node_modules/
+*.log
+
+# Local browser/test artifacts
+output/playwright/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
